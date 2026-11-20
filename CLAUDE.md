@@ -180,6 +180,11 @@ in about a second, silently. And check the deadline `onto run` prints: the agent
 clamps to 30 minutes unless it was installed with `-max-job-time`, and a
 reinstall reverts that.
 
+## A slot round ends with `scripts/prune-superseded.py --apply`
+
+A re-render repoints `corpus.db` at the new file and leaves the old one in `out/`; nothing
+else deletes it, and by 2026-11-20 that was 11 GB of dead drawings on a full disk.
+
 ## A redraw that displaced a render is judged on `/review`, not by hand
 
 `record_render` logs every displacement to `store-queue/review.jsonl` and keeps
