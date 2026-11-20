@@ -6464,6 +6464,13 @@ fetch is still filling and again when the job ends. Do NOT copy the files into
 displaced drawing before anything keeps it, and the board shows no before. `out/ckpt2`
 went in this way on 2026-09-25: 10,198 drawings, 6,847 displacements, 2,040 attempts.
 
+**72 ckpt3 drawings never landed (found 2026-11-20).** Every other drawing in `out/ckpt2`
+and `out/ckpt3` matches or predates the slot's current render, and those were deleted to
+free disk. These 72 (mostly `t1…`/`t43…` parts, plus 4707c06–08, 4864, 4864p33/34, 45341,
+54675, 55167) differ from a current `occt` render made 2026-09-17/18, so the round's newer
+drawing for them never reached the slot. They are kept under `out/ckpt3/<node>/renders/occt/`;
+landing them with `land-store-tree.py` puts the displacements on `/review`.
+
 **A timed-out render left its grandchild running, fixed in `49b1ac1`.** Every
 `TimeoutError` row left a process at a full core with parent 1: studio carried ten of
 them 33 minutes into this round, five cores of ten, keiei four, msb-uai two -- all
