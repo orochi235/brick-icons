@@ -39,7 +39,7 @@ export interface Mapped {
 
 function fillRect(x: number, y: number, w: number, h: number,
                   color: string, opacity?: number): DrawCommand {
-  return { kind: 'path', path: rectPath(x, y, w, h), fill: { color, opacity } };
+  return { kind: 'path', path: rectPath(x, y, w, h), fill: { paint: { color, opacity } } };
 }
 
 /** A stroke straddles its path, so the rect is inset by half the width --
@@ -75,8 +75,8 @@ export function toDrawCommands(cmds: readonly PaintCommand[],
       const alpha = cmd.alpha ?? 1;
       const body: DrawCommand[] = [
         fillRect(cmd.dx, cmd.dy, cmd.dw, cmd.dh, cmd.ground),
-        { kind: 'image', image: sheet, x: cmd.dx, y: cmd.dy, w: cmd.dw, h: cmd.dh,
-          source: { x: cmd.sx, y: cmd.sy, w: cmd.sw, h: cmd.sh },
+        { kind: 'image', image: sheet, x: cmd.dx, y: cmd.dy, width: cmd.dw, height: cmd.dh,
+          source: { x: cmd.sx, y: cmd.sy, width: cmd.sw, height: cmd.sh },
           // Linear reaches half a texel past `source` and bleeds the
           // neighboring tile into every cell edge; nearest does not, and on a
           // minified 5652px atlas it costs -- which is what the two settings
@@ -108,7 +108,7 @@ export function toDrawCommands(cmds: readonly PaintCommand[],
           kind: 'path',
           path: ellipsePath({ x: cmd.dx + (cmd.dw - iw) / 2, y: cmd.dy + (cmd.dh - ih) / 2,
                               width: iw, height: ih }),
-          fill: { color: cmd.fill },
+          fill: { paint: { color: cmd.fill } },
         });
       } else {
         out.push(fillRect(cmd.dx, cmd.dy, cmd.dw, cmd.dh, cmd.fill));

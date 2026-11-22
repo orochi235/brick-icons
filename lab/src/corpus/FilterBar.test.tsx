@@ -38,7 +38,7 @@ it('hides the Legacy family unless the shown slot is in it', () => {
     .toEqual(['Engine', 'Decal']);
 });
 
-// Single-mode ToggleBar is a radiogroup, so the segments are radios.
+// Single-mode SegmentedBar is a radiogroup, so the segments are radios.
 it('offers a segment per family something has been drawn in', () => {
   render(bar());
   expect(screen.getAllByRole('radio').map((b) => b.textContent))

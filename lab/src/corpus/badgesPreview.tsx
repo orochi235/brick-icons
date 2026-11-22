@@ -7,6 +7,7 @@ import { CORNER_BADGES, STRIP_BADGES, type CellBadge } from '@lab/corpus/paint';
 import { Tags } from '@lab/corpus/tags';
 import { STATUS_BADGES } from '@lab/defects/statusBadges';
 import '@lab/corpus/badgesPreview.css';
+import { KitIcons } from '@lab/shared/KitIcons';
 
 /** Every badge at the sizes the wall actually draws them, on one shared
  *  baseline. The marks are canvas geometry, so a test cannot tell you a
@@ -119,5 +120,5 @@ function BadgeSheet() {
 }
 
 createRoot(document.getElementById('root')!).render(
-  <StrictMode><BadgeSheet /></StrictMode>,
+  <StrictMode><KitIcons><BadgeSheet /></KitIcons></StrictMode>,
 );

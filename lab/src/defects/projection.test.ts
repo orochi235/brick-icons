@@ -52,7 +52,7 @@ describe('markToDefectFields', () => {
   it('turns a drawn mark back into the geometry a defect stores', () => {
     const fields = markToDefectFields({
       id: 'pane:naive/n1', target: 'pane:naive', kind: 'line',
-      frac: { x: 0.1, y: 0.2, w: 0.3, h: 0.4 },
+      frac: { x: 0.1, y: 0.2, width: 0.3, height: 0.4 },
       points: [{ x: 0.1, y: 0.2 }, { x: 0.4, y: 0.6 }],
     });
     expect(fields.mark).toEqual({ x: 0.1, y: 0.2, w: 0.3, h: 0.4 });
@@ -63,7 +63,7 @@ describe('markToDefectFields', () => {
   it('leaves points off a rectangle', () => {
     const fields = markToDefectFields({
       id: 'pane:naive/n1', target: 'pane:naive', kind: 'rect',
-      frac: { x: 0, y: 0, w: 0.2, h: 0.2 },
+      frac: { x: 0, y: 0, width: 0.2, height: 0.2 },
     });
     expect(fields.points).toBeUndefined();
   });
@@ -71,7 +71,7 @@ describe('markToDefectFields', () => {
   it('names the engine the mark was drawn on', () => {
     const fields = markToDefectFields({
       id: 'pane:occt/n2', target: 'pane:occt', kind: 'rect',
-      frac: { x: 0, y: 0, w: 0.2, h: 0.2 },
+      frac: { x: 0, y: 0, width: 0.2, height: 0.2 },
     });
     expect(fields.engine).toBe('occt');
   });
@@ -90,7 +90,7 @@ function fakeStore(existing: Annotation[] = []) {
 
 const drawn = (over: Partial<Annotation>): Annotation => ({
   id: 'pane:naive/n1', target: 'pane:naive', kind: 'rect',
-  frac: { x: 0, y: 0, w: 0.1, h: 0.1 }, ...over,
+  frac: { x: 0, y: 0, width: 0.1, height: 0.1 }, ...over,
 });
 
 describe('projectDefects', () => {

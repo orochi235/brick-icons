@@ -1,4 +1,6 @@
-import { Icon, type IconName } from '@weasel-js/labkit/weasel-ui';
+import type { IconRef } from '@weasel-js/icons';
+import { Icon } from '@weasel-js/ui';
+import { icon } from '@lab/icons.gen';
 import type { LabClient, PartHit, SchemaField } from '@lab/api/client';
 import { LAYOUTS } from '@lab/config/nodes';
 import { SOURCE_ORDER } from '@lab/panes/sources';
@@ -29,10 +31,10 @@ const QUICK_KEYS: { key: string; label: string; values?: readonly string[] }[] =
 /** A glyph and a sentence for each pane arrangement. `stack` puts every pane
  *  in one cell, one over another, which is `layers` rather than the kit's
  *  `layoutRows` — that one draws three separate bands. */
-const LAYOUT_ICONS: Record<(typeof LAYOUTS)[number], { icon: IconName; title: string }> = {
-  grid: { icon: 'layoutGrid', title: 'Panes in a grid' },
-  split: { icon: 'layoutColumns', title: 'Panes side by side' },
-  stack: { icon: 'layers', title: 'Panes stacked in one cell' },
+const LAYOUT_ICONS: Record<(typeof LAYOUTS)[number], { icon: IconRef; title: string }> = {
+  grid: { icon: icon('ui:layoutGrid'), title: 'Panes in a grid' },
+  split: { icon: icon('ui:layoutColumns'), title: 'Panes side by side' },
+  stack: { icon: icon('ui:layers'), title: 'Panes stacked in one cell' },
 };
 
 export interface QuickOption { key: string; label: string; values: readonly string[] }

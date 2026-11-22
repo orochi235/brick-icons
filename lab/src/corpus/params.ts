@@ -1,4 +1,3 @@
-import type { ConfigField } from '@weasel-js/labkit';
 import { STATES, kebabKey, paramKeys,
          type BorderedKey, type StateKey } from '@lab/corpus/states';
 
@@ -121,7 +120,19 @@ const COLOR_LABEL = Object.fromEntries([
   ['caretColor', 'Caret color'],
 ]) as Record<ColorParamKey, string>;
 
-/** The unit each numeric row shows after its value. A legacy `ConfigField`
+/** A row of the params panel: labkit's `ConfigField` shape, which 2.0
+ *  removed, kept here for the tables below. */
+export interface ConfigField {
+  key: string;
+  label: string;
+  type: 'slider' | 'number' | 'checkbox' | 'color';
+  default: unknown;
+  min?: number;
+  max?: number;
+  step?: number;
+}
+
+/** The unit each numeric row shows after its value. A `ConfigField`
  *  cannot carry one -- `ParamsPanel` resolves the fields and annotates them
  *  -- and the row reserves the space whether or not a unit is set, so a
  *  label spelling out `(px)` pays twice for it. */

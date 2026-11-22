@@ -38,8 +38,8 @@ test('the atlas blit carries the tile sub-rect and samples nearest', () => {
   // Linear sampling reaches past `source`, which would bleed the neighboring
   // tile into every cell edge.
   expect(img.sampling).toBe('nearest');
-  expect(img.source).toEqual({ x: 4, y: 8, w: 32, h: 32 });
-  expect([img.x, img.y, img.w, img.h]).toEqual([10, 20, 30, 30]);
+  expect(img.source).toEqual({ x: 4, y: 8, width: 32, height: 32 });
+  expect([img.x, img.y, img.width, img.height]).toEqual([10, 20, 30, 30]);
 });
 
 test('a sprite with no sheet draws nothing rather than a bare ground', () => {

@@ -8,6 +8,12 @@ export interface MarkMeta {
   defectId: string;
 }
 
+/** A stored mark keeps `w`/`h`; labkit's annotations take `width`/`height`. */
+export const fracOf = (mark: Mark) =>
+  ({ x: mark.x, y: mark.y, width: mark.w, height: mark.h });
+export const markOf = (frac: { x: number; y: number; width: number; height: number }): Mark =>
+  ({ x: frac.x, y: frac.y, w: frac.width, h: frac.height });
+
 export const targetId = (source: string) => `pane:${source}`;
 export const sourceOfTarget = (target: string) => target.replace(/^pane:/, '') as SourceId;
 
@@ -23,7 +29,7 @@ export function defectToMarks(
     .map((target) => ({
       target,
       kind: defect.kind ?? 'rect',
-      frac: defect.mark,
+      frac: fracOf(defect.mark),
       ...(defect.points?.length ? { points: defect.points } : {}),
       title: defect.title,
       status: defect.status,
@@ -39,7 +45,7 @@ export function markToDefectFields(mark: {
   id: string;
   target: string;
   kind: MarkKind;
-  frac: Mark;
+  frac: { x: number; y: number; width: number; height: number };
   points?: readonly { x: number; y: number }[];
 }): {
   mark: Mark;
@@ -48,7 +54,7 @@ export function markToDefectFields(mark: {
   points?: { x: number; y: number }[];
 } {
   return {
-    mark: mark.frac,
+    mark: markOf(mark.frac),
     engine: sourceOfTarget(mark.target),
     ...(mark.kind !== 'rect' ? { kind: mark.kind } : {}),
     ...(mark.points?.length ? { points: [...mark.points] } : {}),

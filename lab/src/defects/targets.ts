@@ -11,7 +11,7 @@ export const POSITION_DEPENDS_ON = ['angle', 'shading', 'shade_style'] as const;
 export interface PaneEntry {
   id: SourceId;
   ref: RefObject<HTMLElement | null>;
-  content: { w: number; h: number };
+  content: { width: number; height: number };
   base?: () => CaptureSource;
 }
 

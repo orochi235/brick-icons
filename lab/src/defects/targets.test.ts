@@ -13,12 +13,12 @@ describe('createTargetRegistry', () => {
     const ref = createRef<HTMLDivElement>();
     reg.publish('t1', {
       camera: HOME,
-      panes: [{ id: 'naive', ref, content: { w: 900, h: 900 } }],
+      panes: [{ id: 'naive', ref, content: { width: 900, height: 900 } }],
     });
     const t = reg.targets('t1')[0]!;
     expect(t.id).toBe('pane:naive');
     expect(t.ref).toBe(ref);
-    expect(t.content).toEqual({ w: 900, h: 900 });
+    expect(t.content).toEqual({ width: 900, height: 900 });
     expect(t.view).toBe(HOME);
     expect(t.positionDependsOn).toEqual(['angle', 'shading', 'shade_style']);
   });
@@ -28,13 +28,13 @@ describe('createTargetRegistry', () => {
     reg.publish('t1', {
       camera: HOME,
       panes: [
-        { id: 'naive', ref: createRef(), content: { w: 800, h: 400 } },
-        { id: 'occt', ref: createRef(), content: { w: 200, h: 900 } },
+        { id: 'naive', ref: createRef(), content: { width: 800, height: 400 } },
+        { id: 'occt', ref: createRef(), content: { width: 200, height: 900 } },
       ],
     });
     const [a, b] = [reg.targets('t1')[0]!, reg.targets('t1')[1]!];
-    expect(a.content).toEqual({ w: 800, h: 400 });
-    expect(b.content).toEqual({ w: 200, h: 900 });
+    expect(a.content).toEqual({ width: 800, height: 400 });
+    expect(b.content).toEqual({ width: 200, height: 900 });
   });
 
   it('reads the camera live, so a pan after publish is seen', () => {
@@ -43,7 +43,7 @@ describe('createTargetRegistry', () => {
     const moved = { zoom: 2, pan: { x: 10, y: 20 } };
     reg.publish('t1', {
       camera: moved,
-      panes: [{ id: 'occt', ref: createRef(), content: { w: 900, h: 900 } }],
+      panes: [{ id: 'occt', ref: createRef(), content: { width: 900, height: 900 } }],
     });
     expect(reg.targets('t1')[0]?.view).toBe(moved);
   });
@@ -52,7 +52,7 @@ describe('createTargetRegistry', () => {
     const reg = createTargetRegistry();
     reg.publish('t1', {
       camera: HOME,
-      panes: [{ id: 'naive', ref: createRef(), content: { w: 900, h: 900 } }],
+      panes: [{ id: 'naive', ref: createRef(), content: { width: 900, height: 900 } }],
     });
     reg.publish('t1', { camera: HOME, panes: [] });
     expect(reg.targets('t1')).toEqual([]);
@@ -62,16 +62,16 @@ describe('createTargetRegistry', () => {
     const reg = createTargetRegistry();
     const a = createRef<HTMLDivElement>();
     const b = createRef<HTMLDivElement>();
-    reg.publish('t1', { camera: HOME, panes: [{ id: 'naive', ref: a, content: { w: 100, h: 100 } }] });
-    reg.publish('t2', { camera: HOME, panes: [{ id: 'naive', ref: b, content: { w: 900, h: 900 } }] });
+    reg.publish('t1', { camera: HOME, panes: [{ id: 'naive', ref: a, content: { width: 100, height: 100 } }] });
+    reg.publish('t2', { camera: HOME, panes: [{ id: 'naive', ref: b, content: { width: 900, height: 900 } }] });
     expect(reg.targets('t1')[0]!.ref).toBe(a);
-    expect(reg.targets('t1')[0]!.content).toEqual({ w: 100, h: 100 });
+    expect(reg.targets('t1')[0]!.content).toEqual({ width: 100, height: 100 });
     expect(reg.targets('t2')[0]!.ref).toBe(b);
   });
 
   it('forgets a trial that closed', () => {
     const reg = createTargetRegistry();
-    reg.publish('t1', { camera: HOME, panes: [{ id: 'naive', ref: createRef(), content: { w: 1, h: 1 } }] });
+    reg.publish('t1', { camera: HOME, panes: [{ id: 'naive', ref: createRef(), content: { width: 1, height: 1 } }] });
     reg.forget('t1');
     expect(reg.targets('t1')).toEqual([]);
   });

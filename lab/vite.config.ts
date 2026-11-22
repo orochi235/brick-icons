@@ -111,7 +111,7 @@ export default defineConfig({
     // read a context, so a second copy makes them throw "Hooks can only be
     // used within the Canvas component" from inside a Canvas.
     dedupe: ['react', 'react-dom', 'three',
-             '@weasel-js/core', '@weasel-js/labkit', '@weasel-js/ui'],
+             '@weasel-js/core', '@weasel-js/icons', '@weasel-js/labkit', '@weasel-js/ui'],
   },
   /* Everything the lightbox needs, named here because nothing else imports it.
    *

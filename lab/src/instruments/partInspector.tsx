@@ -18,7 +18,7 @@ import { diffCaption, diffWarning, useDiff } from '@lab/panes/useDiff';
 import { FileDefectDialog } from '@lab/defects/FileDefectDialog';
 import { DefectCard } from '@lab/defects/DefectCard';
 import { buildDefect, STATUSES, useDefects } from '@lab/defects/useDefects';
-import { markToDefectFields, projectDefects, targetId,
+import { markOf, markToDefectFields, projectDefects, targetId,
   type MarkMeta } from '@lab/defects/projection';
 import { createTargetRegistry, type TargetRegistry } from '@lab/defects/targets';
 import { useReference } from '@lab/panes/useReference';
@@ -149,10 +149,7 @@ function Panes({ ctx, client, registry }:
       // The measured body, not `render_px`: a stored fraction has always been
       // a fraction of the box the layout gave the pane. Passing the render
       // size instead moves every defect filed before today.
-      content: (() => {
-        const box = boxes[s.id] ?? { width: 1, height: 1 };
-        return { w: box.width, h: box.height };
-      })(),
+      content: boxes[s.id] ?? { width: 1, height: 1 },
       base: () => baseOf(deps, s),
     })),
   });
@@ -187,7 +184,7 @@ function Panes({ ctx, client, registry }:
       {pending ? (
         <FileDefectDialog
           part={part}
-          mark={pending.frac}
+          mark={markOf(pending.frac)}
           engines={engineIds}
           onCancel={() => { marks.remove(pending.id); setPending(null); }}
           onFile={async (fields) => {
@@ -236,10 +233,9 @@ export function createPartInspector(fields: SchemaField[], client: LabClient) {
 
     config: f.schema({ part: f.string('').section('Part').debounce(400), ...nodes } as never) as never,
 
-    // Both `config` and `defaultConfig` are supplied. `defineInstrument`
-    // synthesizes the latter only when it is absent, and `addTrial` calls it,
-    // which is how the pending part reaches the new trial. Task 15's
-    // walkthrough is what confirms this at runtime.
+    // Both `config` and `defaultConfig` are supplied: a new trial starts from
+    // `defaultConfig` when there is one, which is how the pending part reaches
+    // it.
     defaultConfig: () => ({ ...defaults, part: takePendingPart() }),
 
     initialState: () => ({

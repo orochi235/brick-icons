@@ -1,4 +1,5 @@
 import { describe, expect, it, vi } from 'vitest';
+import { defaultConfigOf } from '@weasel-js/labkit';
 import { createPartInspector } from '@lab/instruments/partInspector';
 import { setPendingPart } from '@lab/config/pending';
 import type { LabClient } from '@lab/api/client';
@@ -21,15 +22,15 @@ describe('createPartInspector', () => {
 
   it('opens on the pending part', () => {
     setPendingPart('3941');
-    expect(createPartInspector(FIELDS, client).defaultConfig().part).toBe('3941');
+    expect(defaultConfigOf(createPartInspector(FIELDS, client)).part).toBe('3941');
   });
 
   it('opens empty when nothing is pending', () => {
-    expect(createPartInspector(FIELDS, client).defaultConfig().part).toBe('');
+    expect(defaultConfigOf(createPartInspector(FIELDS, client)).part).toBe('');
   });
 
   it('takes its config keys from the schema it was given', () => {
-    const config = createPartInspector(FIELDS, client).defaultConfig();
+    const config = defaultConfigOf(createPartInspector(FIELDS, client));
     expect(config.engine).toBe('naive');
     // The lab's opening combo overrides the CLI default here: a pane shows an
     // SVG, and `--shading normal` produces none. See OPENING_COMBO.
@@ -41,21 +42,21 @@ describe('createPartInspector', () => {
   // driven by `config.sources`, which PoseBar writes.
   // Engine alone since 7080ca3; a trial wanting the comparison turns Legacy on.
   it('opens with the Engine pane alone', () => {
-    const config = createPartInspector(FIELDS, client).defaultConfig();
+    const config = defaultConfigOf(createPartInspector(FIELDS, client));
     expect(config.sources).toEqual(['occt']);
   });
 
   it('re-runs the job when the part changes', () => {
     const instrument = createPartInspector(FIELDS, client);
-    const state = instrument.initialState(instrument.defaultConfig());
-    const before = instrument.job!.key!({ ...instrument.defaultConfig(), part: '3941' }, state);
-    const after = instrument.job!.key!({ ...instrument.defaultConfig(), part: '4070' }, state);
+    const state = instrument.initialState(defaultConfigOf(instrument));
+    const before = instrument.job!.key!({ ...defaultConfigOf(instrument), part: '3941' }, state);
+    const after = instrument.job!.key!({ ...defaultConfigOf(instrument), part: '4070' }, state);
     expect(before).not.toEqual(after);
   });
 
   it('re-runs the job when a render flag changes', () => {
     const instrument = createPartInspector(FIELDS, client);
-    const base = { ...instrument.defaultConfig(), part: '3941' };
+    const base = { ...defaultConfigOf(instrument), part: '3941' };
     const state = instrument.initialState(base);
     expect(instrument.job!.key!(base, state))
       .not.toEqual(instrument.job!.key!({ ...base, shading: 'cel' }, state));
@@ -63,7 +64,7 @@ describe('createPartInspector', () => {
 
   it('does not re-run the job when only the layout changes', () => {
     const instrument = createPartInspector(FIELDS, client);
-    const base = { ...instrument.defaultConfig(), part: '3941' };
+    const base = { ...defaultConfigOf(instrument), part: '3941' };
     const state = instrument.initialState(base);
     expect(instrument.job!.key!(base, state))
       .toEqual(instrument.job!.key!({ ...base, layout: 'stack' }, state));
@@ -71,7 +72,7 @@ describe('createPartInspector', () => {
 
   it('records a failed render as the pane\'s error', () => {
     const instrument = createPartInspector(FIELDS, client);
-    const state = instrument.initialState(instrument.defaultConfig());
+    const state = instrument.initialState(defaultConfigOf(instrument));
     const next = instrument.job!.onItem(
       { source: 'occt', signature: 'sig',
         result: { ok: false, cached: false, argv: [], command: '',
@@ -82,7 +83,7 @@ describe('createPartInspector', () => {
 
   it('folds a finished render into state under its source', () => {
     const instrument = createPartInspector(FIELDS, client);
-    const state = instrument.initialState(instrument.defaultConfig());
+    const state = instrument.initialState(defaultConfigOf(instrument));
     const next = instrument.job!.onItem(
       { source: 'occt', signature: 'sig',
         result: { ok: true, cached: false, argv: [], command: '',
@@ -94,7 +95,7 @@ describe('createPartInspector', () => {
 
   it('stamps a render with the run it came from, so a pane can spot a stale one', () => {
     const instrument = createPartInspector(FIELDS, client);
-    const state = instrument.initialState(instrument.defaultConfig());
+    const state = instrument.initialState(defaultConfigOf(instrument));
     const next = instrument.job!.onItem(
       { source: 'occt', signature: 'sig',
         result: { ok: true, cached: false, argv: [], command: '', key: 'k1',

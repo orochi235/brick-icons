@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { FloatingPanel, Lab } from '@weasel-js/labkit';
+import { Lab, PersistedFloatingPanel } from '@weasel-js/labkit';
 import type { Instrument, TrialContribution } from '@weasel-js/labkit';
 import type { LabClient } from '@lab/api/client';
 import { PartSearch } from '@lab/shared/PartSearch';
@@ -10,7 +10,7 @@ import { setPendingPart, useOpenPart } from '@lab/config/pending';
 import { LAB_PATH, PAGES } from '@lab/nav/pages';
 import '@lab/app.css';
 
-// `FloatingPanel` is a positioned box and nothing else -- it carries neither a
+// `PersistedFloatingPanel` is a positioned box and nothing else -- it carries neither a
 // title nor a dismissal, so both are written here as its first child.
 function AllDefects({ client }: { client: LabClient }) {
   const openPart = useOpenPart();
@@ -30,7 +30,7 @@ function AllDefects({ client }: { client: LabClient }) {
   }
 
   return (
-    <FloatingPanel anchor="bottom-right" persist="defects"
+    <PersistedFloatingPanel anchor="bottom-right" persist="defects"
       className="defects-panel">
       <div className="defects-panel-head">
         <strong>Defects</strong>
@@ -46,7 +46,7 @@ function AllDefects({ client }: { client: LabClient }) {
           setDefects((await client.defects()) as Defect[]);
         }}
       />
-    </FloatingPanel>
+    </PersistedFloatingPanel>
   );
 }
 
@@ -119,13 +119,13 @@ export function App({ instruments, client }:
   return (
     <Lab
       instruments={instruments}
-      defaultInstrument="part-inspector"
+      opening={['part-inspector']}
       storageKey="brick-icons-lab"
       title="brick-icons lab"
       pages={PAGES}
       path={LAB_PATH}
       chrome={TRIAL_CHROME}
-      controls={controls}
+      renderers={controls}
       suppress={['snapshot']}
     >
       <TitleBar client={client} />

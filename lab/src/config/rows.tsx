@@ -1,5 +1,5 @@
 import { PropertyRow } from '@weasel-js/labkit';
-import type { ControlRenderer } from '@weasel-js/labkit';
+import type { LeafRenderer } from '@weasel-js/labkit';
 import type { LabClient } from '@lab/api/client';
 import { ColorField } from '@lab/config/ColorRow';
 
@@ -35,7 +35,7 @@ interface Leaf {
 
 const leafOf = (pref: unknown): Leaf => (pref ?? {}) as Leaf;
 
-const numberRow: ControlRenderer = ({ path, pref, value, setValue }) => {
+const numberRow: LeafRenderer = ({ path, pref, value, setValue }) => {
   const leaf = leafOf(pref);
   return (
     <PropertyRow layout="inline" label={leaf.label ?? path} description={leaf.description}>
@@ -54,7 +54,7 @@ const numberRow: ControlRenderer = ({ path, pref, value, setValue }) => {
   );
 };
 
-const stringRow: ControlRenderer = ({ path, pref, value, setValue }) => {
+const stringRow: LeafRenderer = ({ path, pref, value, setValue }) => {
   const leaf = leafOf(pref);
   return (
     <PropertyRow layout="inline" label={leaf.label ?? path} description={leaf.description}>
@@ -68,7 +68,7 @@ const stringRow: ControlRenderer = ({ path, pref, value, setValue }) => {
   );
 };
 
-const enumRow: ControlRenderer = ({ path, pref, value, setValue }) => {
+const enumRow: LeafRenderer = ({ path, pref, value, setValue }) => {
   const leaf = leafOf(pref);
   return (
     <PropertyRow layout="inline" label={leaf.label ?? path} description={leaf.description}>
@@ -87,7 +87,7 @@ const enumRow: ControlRenderer = ({ path, pref, value, setValue }) => {
   );
 };
 
-const booleanRow: ControlRenderer = ({ path, pref, value, setValue }) => {
+const booleanRow: LeafRenderer = ({ path, pref, value, setValue }) => {
   const leaf = leafOf(pref);
   return (
     <PropertyRow layout="inline" label={leaf.label ?? path} description={leaf.description}>
@@ -102,7 +102,7 @@ const booleanRow: ControlRenderer = ({ path, pref, value, setValue }) => {
 
 /** Keyed by leaf kind. `color` is left to labkit, whose color row is already
  *  inline and carries a picker this would only make worse. */
-export const COMPACT_ROWS: Record<string, ControlRenderer> = {
+export const COMPACT_ROWS: Record<string, LeafRenderer> = {
   number: numberRow,
   string: stringRow,
   enum: enumRow,
@@ -113,10 +113,10 @@ export const COMPACT_ROWS: Record<string, ControlRenderer> = {
  *  hex, an LDraw code or a name, and the palette that resolves the last two
  *  lives behind the API — so this row is keyed by config path, over the
  *  `string` row its leaf would otherwise get. */
-export function rowsFor(client: LabClient): Record<string, ControlRenderer> {
+export function rowsFor(client: LabClient): Record<string, LeafRenderer> {
   // No label: the swatch and the palette names say what the field is, and the
   // value is what needs the width.
-  const partColor: ControlRenderer = ({ pref, value, setValue }) => {
+  const partColor: LeafRenderer = ({ pref, value, setValue }) => {
     const leaf = leafOf(pref);
     return (
       <ColorField

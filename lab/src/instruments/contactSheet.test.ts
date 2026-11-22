@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest';
+import { defaultConfigOf } from '@weasel-js/labkit';
 import { createContactSheet } from '@lab/instruments/contactSheet';
 import type { LabClient } from '@lab/api/client';
 import type { SchemaField } from '@lab/api/types';
@@ -24,23 +25,23 @@ describe('createContactSheet', () => {
   });
 
   it('opens on the first list', () => {
-    expect(createContactSheet(FIELDS, LISTS, client).defaultConfig().list)
+    expect(defaultConfigOf(createContactSheet(FIELDS, LISTS, client)).list)
       .toBe('specimens');
   });
 
   it('takes its render flags from the CLI schema', () => {
-    const config = createContactSheet(FIELDS, LISTS, client).defaultConfig();
+    const config = defaultConfigOf(createContactSheet(FIELDS, LISTS, client));
     expect(config.engine).toBe('naive');
   });
 
   it('starts with no cells', () => {
     const instrument = createContactSheet(FIELDS, LISTS, client);
-    expect(instrument.initialState(instrument.defaultConfig()).cells).toEqual([]);
+    expect(instrument.initialState(defaultConfigOf(instrument)).cells).toEqual([]);
   });
 
   it('re-runs when the list changes', () => {
     const instrument = createContactSheet(FIELDS, LISTS, client);
-    const base = instrument.defaultConfig();
+    const base = defaultConfigOf(instrument);
     const state = instrument.initialState(base);
     expect(instrument.job!.key!(base, state))
       .not.toEqual(instrument.job!.key!({ ...base, list: 'parts' }, state));
@@ -48,7 +49,7 @@ describe('createContactSheet', () => {
 
   it('re-runs when a render flag changes', () => {
     const instrument = createContactSheet(FIELDS, LISTS, client);
-    const base = instrument.defaultConfig();
+    const base = defaultConfigOf(instrument);
     const state = instrument.initialState(base);
     expect(instrument.job!.key!(base, state))
       .not.toEqual(instrument.job!.key!({ ...base, engine: 'occt' }, state));
@@ -56,7 +57,7 @@ describe('createContactSheet', () => {
 
   it('appends each cell as it arrives, keeping order', () => {
     const instrument = createContactSheet(FIELDS, LISTS, client);
-    let state = instrument.initialState(instrument.defaultConfig());
+    let state = instrument.initialState(defaultConfigOf(instrument));
     state = instrument.job!.onItem(
       { part: '3001', key: 'k1', svg: '3001.svg', error: null, seconds: 1 }, state);
     state = instrument.job!.onItem(
@@ -74,8 +75,8 @@ describe('the contact sheet and the CLI', () => {
     // `--list` names a FILE of part ids, so `--list manifest:spread` fails
     // every render in the sheet with FileNotFoundError.
     const instrument = createContactSheet(FIELDS, LISTS, client);
-    const key = instrument.job!.key!(instrument.defaultConfig(),
-                                     instrument.initialState(instrument.defaultConfig()));
+    const key = instrument.job!.key!(defaultConfigOf(instrument),
+                                     instrument.initialState(defaultConfigOf(instrument)));
     expect(JSON.stringify(key)).not.toContain('"list"');
   });
 });

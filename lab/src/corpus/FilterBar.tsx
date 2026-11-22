@@ -1,4 +1,4 @@
-import { Select, ToggleBar } from '@weasel-js/ui';
+import { SegmentedBar, Select } from '@weasel-js/ui';
 import { FAMILY_LABEL, facetOf, familiesIn, familyOf, slotIn,
          type Family } from '@lab/corpus/slotFamily';
 import '@lab/corpus/FilterBar.css';
@@ -27,10 +27,10 @@ export function FilterBar({ sources, source, onSource }: {
 
   return (
     <div className="corpus-bar">
-      <ToggleBar size="sm" variant="minimal" ariaLabel="Engine"
-                 className="corpus-bar__engine"
-                 items={families.map((f) => ({ value: f, label: FAMILY_LABEL[f] }))}
-                 value={family} onChange={pickFamily} />
+      <SegmentedBar size="sm" variant="minimal" aria-label="Engine"
+                    className="corpus-bar__engine"
+                    items={families.map((f) => ({ value: f, label: FAMILY_LABEL[f] }))}
+                    value={family} onChange={pickFamily} />
       {/* One slot in the family is no choice -- decal is the whole family --
           so the dropdown is not offered. No visible caption: the facet names
           say what they are; `aria-label` carries the name for anyone who
