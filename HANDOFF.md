@@ -1,9 +1,7 @@
 ## 2026-11-22: the lab is on weasel 2.0.0; `onto test` needs `--in brick-icons`
 
-The lab runs on @weasel-js 2.0.0 (`30dace8`, `e9b3102`), with vite 8 and vitest 4. Its default
-build fails until pezlie publishes a release built on weasel 2.0: the published 0.4.5 still
-imports `fromConfigFields`, `FloatingPanel` and `ToggleBar`, which 2.0 removed. Build with
-`PEZLIE=~/src/pezlie` until then, and bump the `^0.4.5` pin once the release is out.
+The lab runs on @weasel-js 2.0.0 (`30dace8`, `e9b3102`), with vite 8 and vitest 4, and on
+pezlie 0.5.0, the first pezlie built on weasel 2.0.
 
 A plain `onto test` picks a pooled `brick-icons-wt*` tree, and none of those hold
 `vendor/ldraw`. `scripts/provision-node.sh` fills only the `brick-icons` tree, so the setup
