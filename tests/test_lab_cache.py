@@ -40,3 +40,12 @@ def test_artifacts_lists_what_a_render_wrote(tmp_path):
 
 def test_artifacts_is_empty_for_a_missing_dir(tmp_path):
     assert cache.artifacts(tmp_path / "nope") == []
+
+
+def test_a_repeated_flag_keys_on_its_last_occurrence():
+    """argparse keeps the last `--width`, so the two orders are two renders."""
+    a = cache.key(["3001", "--width", "10", "--width", "20"])
+    b = cache.key(["3001", "--width", "20", "--width", "10"])
+    assert a != b
+    assert a == cache.key(["3001", "--width", "20"])
+    assert cache.key(["3001", "--width=10", "--width", "20"]) == a

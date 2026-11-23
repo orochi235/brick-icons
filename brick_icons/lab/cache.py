@@ -1,7 +1,8 @@
 """Rendered artifacts, keyed by the argv that produced them.
 
 The key sorts the flags so that two commands that differ only in the order
-their flags were typed hit one cache entry rather than two.
+their flags were typed hit one cache entry rather than two. A flag given twice
+keys on its last occurrence, the one argparse keeps.
 """
 from __future__ import annotations
 
@@ -12,18 +13,18 @@ DEFAULT_ROOT = Path("out/lab")
 
 
 def _canonical(argv: list[str]) -> str:
-    parts, flags, i = [], [], 0
+    parts, flags, i = [], {}, 0
     while i < len(argv):
         if argv[i].startswith("--"):
             j = i + 1
             while j < len(argv) and not argv[j].startswith("--"):
                 j += 1
-            flags.append(" ".join(argv[i:j]))
+            flags[argv[i].split("=", 1)[0]] = " ".join(argv[i:j])
             i = j
         else:
             parts.append(argv[i])
             i += 1
-    return "\x00".join([*parts, *sorted(flags)])
+    return "\x00".join([*parts, *sorted(flags.values())])
 
 
 def key(argv: list[str]) -> str:
