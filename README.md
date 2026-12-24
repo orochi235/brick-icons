@@ -475,8 +475,8 @@ included. It reports no faces, so fills and `--shade-style` do nothing.
 It is not the default yet: a body no primitive matches still arrives as raw
 triangles and loses the arcs `arcfit` recovers on the naive path (`32062`, all
 19), and several parts carry known artifacts. `scripts/compare-engines.py`
-re-derives the current per-part deltas across the `outline` corpus; the
-`occt-port` branch's handoff lists what is still open.
+re-derives the current per-part deltas across the `outline` corpus;
+`tests/goldens/defects.toml` lists what is still open.
 
 `scripts/compare-silhouette-truth.py` answers the prior question — whether an
 outline feature is real geometry at all — by rasterizing the .dat's own
