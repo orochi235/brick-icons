@@ -26,6 +26,9 @@ only on cones.
 Every measurement is in [table.md](table.md) and `results.json`. Its third tool, `strict`, is ours
 without the snapping and the faceted fallback described below: 6 of 13.
 
+The STEP files are not in git: they come to about 11 MB, and `scripts/cad/bench.py` remakes them (see
+the end). Git ignores any put in `ldraw2solid/` and `ours/` here.
+
 ## What a pass means
 
 The STEP file is read back, and has to be one closed, BRepCheck-valid solid with no free edges, the
@@ -53,8 +56,7 @@ No bounding boxes disagree.
   close. Ours is left with 650 free edges, even fully faceted.
 - **3713**: LDraw's own points disagree by 0.003 LDU, over the 0.001 LDU both tools allow.
   ldraw2solid writes a closed, valid solid, and says itself that it is wrong: 42 internal caps are
-  left in, 67 probe points are wrong, and its surface is up to 1.3 mm off LDraw's. It is kept as
-  `3713.REJECTED.step` so it can be looked at.
+  left in, 67 probe points are wrong, and its surface is up to 1.3 mm off LDraw's.
 - **3647**: ldraw2solid ran past the 60 s cap. Given longer, it was stopped after about 7 minutes
   with the job at 145 GB of memory. Ours does not close where the axle hole's edge is split.
 - **4589**: the same `IndexError`. With it fixed, ldraw2solid's mesh closes but its STEP solid does not.

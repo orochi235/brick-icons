@@ -45,3 +45,6 @@ store-queue/before/
 
 # defects.py's lock file, written beside defects.toml
 .defects.lock
+
+# solids scripts/cad/bench.py makes; large, and remade in minutes
+/docs/cad-solids/**/*.step
