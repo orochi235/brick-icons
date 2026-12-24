@@ -1,7 +1,6 @@
 ## 2026-12-23: LDraw parts as CAD solids; the verdict is ldraw2solid
 
-Branch `worktree-buildable-parts`, in `.claude/worktrees/buildable-parts`; not merged or pushed.
-The brief is finished. Results, reasons, and caveats are in `docs/cad-solids/README.md`, and the
+Merged to main from `worktree-buildable-parts`. The brief is finished. Results, reasons, and caveats are in `docs/cad-solids/README.md`, and the
 code is in `scripts/cad/`. Nothing in `brick_icons/` or the goldens changed.
 
 The request, 2026-12-24T00:13:23.159Z:
