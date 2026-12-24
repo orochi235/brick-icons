@@ -60,7 +60,9 @@ if __name__ == "__main__":
     ap.add_argument("--ldraw", type=Path, default=Path("vendor/ldraw"))
     ap.add_argument("--rounds", type=int, default=3)
     ap.add_argument("--cap", type=float, default=60)
-    ap.add_argument("--long-cap", type=float, default=1200)
+    ap.add_argument("--long-cap", type=float, default=0,
+                    help="seconds for one more try at what hit --cap. 3647 in "
+                         "ldraw2solid took 145 GB in 7 minutes: watch it")
     a = ap.parse_args()
     src, py = setup(a.l2s.resolve())
     out, lib = a.out.resolve(), a.ldraw.resolve()
@@ -88,7 +90,8 @@ if __name__ == "__main__":
                 runs.append({"round": r, "tool": tool, "part": part, **got})
                 print(runs[-1], flush=True)
             print(f"onto: progress {r * len(PARTS) + n + 1}/{total}", flush=True)
-    for tool, part in sorted(stuck):
+    (out / "runs.json").write_text(json.dumps(runs, indent=1))
+    for tool, part in sorted(stuck) if a.long_cap else ():
         got = timed(*command(tool, part), a.long_cap, out / tool / f"{part}.log")
         runs.append({"round": "long", "tool": tool, "part": part, **got})
         print(runs[-1], flush=True)

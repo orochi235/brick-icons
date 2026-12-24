@@ -1,0 +1,1257 @@
+{
+ "32523": {
+  "group": "mating",
+  "title": "Technic Beam 3",
+  "probe_points": 1143,
+  "ldraw2solid": {
+   "made": true,
+   "solids": 1,
+   "shells": 1,
+   "closed": true,
+   "valid": true,
+   "free_edges": 0,
+   "edges_3plus": 0,
+   "volume_mm3": 659.1296235753894,
+   "area_mm2": 1205.1161158350924,
+   "bbox_mm": [
+    [
+     -3.6,
+     -11.6,
+     -4.0
+    ],
+    [
+     3.6,
+     11.6,
+     4.0
+    ]
+   ],
+   "faces": {
+    "plane": 130,
+    "cylinder": 19
+   },
+   "n_faces": 149,
+   "bbox_off_mm": 0.0,
+   "probes_wrong": 0,
+   "surface_off_mm": 0.0688,
+   "pass": true,
+   "exit": 0,
+   "wall_s": 1.478,
+   "cpu_s": 1.533,
+   "said": "wrote ldraw2solid/32523.step"
+  },
+  "ours": {
+   "made": true,
+   "solids": 1,
+   "shells": 1,
+   "closed": true,
+   "valid": true,
+   "free_edges": 0,
+   "edges_3plus": 0,
+   "volume_mm3": 659.5777696032153,
+   "area_mm2": 1204.4123326416518,
+   "bbox_mm": [
+    [
+     -3.6,
+     -11.6,
+     -4.0
+    ],
+    [
+     3.6,
+     11.6,
+     4.0
+    ]
+   ],
+   "faces": {
+    "plane": 154,
+    "cylinder": 19
+   },
+   "n_faces": 173,
+   "bbox_off_mm": 0.0,
+   "probes_wrong": 0,
+   "surface_off_mm": 0.0688,
+   "pass": true,
+   "exit": 0,
+   "wall_s": 2.907,
+   "cpu_s": 2.875,
+   "said": "",
+   "info": {
+    "walls": 43,
+    "walls_faceted": 16,
+    "rounds": 2,
+    "snap_moved_ldu": 0.00024486783626916694,
+    "sweeps": 0
+   }
+  },
+  "strict": {
+   "made": false,
+   "pass": false,
+   "exit": 1,
+   "wall_s": 2.006,
+   "cpu_s": 1.946,
+   "said": "RuntimeError: no closed material cell among 0",
+   "info": {
+    "walls": 43,
+    "walls_faceted": 0,
+    "rounds": 1,
+    "snap_moved_ldu": 0.0,
+    "sweeps": 0
+   }
+  }
+ },
+ "32316": {
+  "group": "mating",
+  "title": "Technic Beam 5",
+  "probe_points": 1116,
+  "ldraw2solid": {
+   "made": true,
+   "solids": 1,
+   "shells": 1,
+   "closed": true,
+   "valid": true,
+   "free_edges": 0,
+   "edges_3plus": 0,
+   "volume_mm3": 1159.8222038318893,
+   "area_mm2": 2055.3579240481945,
+   "bbox_mm": [
+    [
+     -3.6,
+     -19.6,
+     -4.0
+    ],
+    [
+     3.6,
+     19.6,
+     4.0
+    ]
+   ],
+   "faces": {
+    "plane": 252,
+    "cylinder": 33
+   },
+   "n_faces": 285,
+   "bbox_off_mm": 0.0,
+   "probes_wrong": 0,
+   "surface_off_mm": 0.0684,
+   "pass": true,
+   "exit": 0,
+   "wall_s": 2.459,
+   "cpu_s": 2.569,
+   "said": "wrote ldraw2solid/32316.step"
+  },
+  "ours": {
+   "made": true,
+   "solids": 1,
+   "shells": 1,
+   "closed": true,
+   "valid": true,
+   "free_edges": 0,
+   "edges_3plus": 0,
+   "volume_mm3": 1160.7187385004197,
+   "area_mm2": 2053.9503591338407,
+   "bbox_mm": [
+    [
+     -3.6,
+     -19.6,
+     -4.0
+    ],
+    [
+     3.6,
+     19.6,
+     4.0
+    ]
+   ],
+   "faces": {
+    "plane": 302,
+    "cylinder": 33
+   },
+   "n_faces": 335,
+   "bbox_off_mm": 0.0,
+   "probes_wrong": 0,
+   "surface_off_mm": 0.0684,
+   "pass": true,
+   "exit": 0,
+   "wall_s": 4.712,
+   "cpu_s": 4.649,
+   "said": "",
+   "info": {
+    "walls": 81,
+    "walls_faceted": 32,
+    "rounds": 2,
+    "snap_moved_ldu": 0.0002457027836015003,
+    "sweeps": 0
+   }
+  },
+  "strict": {
+   "made": false,
+   "pass": false,
+   "exit": 1,
+   "wall_s": 3.035,
+   "cpu_s": 2.997,
+   "said": "RuntimeError: no closed material cell among 0",
+   "info": {
+    "walls": 81,
+    "walls_faceted": 0,
+    "rounds": 1,
+    "snap_moved_ldu": 0.0,
+    "sweeps": 0
+   }
+  }
+ },
+ "2780": {
+  "group": "mating",
+  "title": "Technic Pin with Friction and Slots",
+  "probe_points": 1184,
+  "ldraw2solid": {
+   "made": false,
+   "pass": false,
+   "exit": 1,
+   "wall_s": 0.348,
+   "cpu_s": 0.333,
+   "said": "IndexError: index 1252 is out of bounds for axis 0 with size 1252"
+  },
+  "ours": {
+   "made": false,
+   "pass": false,
+   "exit": 1,
+   "wall_s": 7.755,
+   "cpu_s": 7.712,
+   "said": "RuntimeError: no closed material cell among 0",
+   "info": {
+    "walls": 76,
+    "walls_faceted": 76,
+    "rounds": 6,
+    "snap_moved_ldu": 0.000923953897302988,
+    "sweeps": 0
+   }
+  },
+  "strict": {
+   "made": false,
+   "pass": false,
+   "exit": 1,
+   "wall_s": 4.534,
+   "cpu_s": 4.489,
+   "said": "RuntimeError: no closed material cell among 0",
+   "info": {
+    "walls": 76,
+    "walls_faceted": 0,
+    "rounds": 1,
+    "snap_moved_ldu": 0.0,
+    "sweeps": 0
+   }
+  }
+ },
+ "3705": {
+  "group": "mating",
+  "title": "Technic Axle 4",
+  "probe_points": 1165,
+  "ldraw2solid": {
+   "made": true,
+   "solids": 1,
+   "shells": 1,
+   "closed": true,
+   "valid": true,
+   "free_edges": 0,
+   "edges_3plus": 0,
+   "volume_mm3": 384.18047879366463,
+   "area_mm2": 583.2289456507355,
+   "bbox_mm": [
+    [
+     -15.8,
+     -2.4,
+     -2.4
+    ],
+    [
+     15.8,
+     2.4,
+     2.4
+    ]
+   ],
+   "faces": {
+    "plane": 114
+   },
+   "n_faces": 114,
+   "bbox_off_mm": 0.0,
+   "probes_wrong": 0,
+   "surface_off_mm": 0.0,
+   "pass": true,
+   "exit": 0,
+   "wall_s": 0.655,
+   "cpu_s": 0.659,
+   "said": "wrote ldraw2solid/3705.step"
+  },
+  "ours": {
+   "made": true,
+   "solids": 1,
+   "shells": 1,
+   "closed": true,
+   "valid": true,
+   "free_edges": 0,
+   "edges_3plus": 0,
+   "volume_mm3": 384.1804983418691,
+   "area_mm2": 583.2289584142098,
+   "bbox_mm": [
+    [
+     -15.8,
+     -2.4,
+     -2.4
+    ],
+    [
+     15.8,
+     2.4,
+     2.4
+    ]
+   ],
+   "faces": {
+    "plane": 130
+   },
+   "n_faces": 130,
+   "bbox_off_mm": 0.0,
+   "probes_wrong": 0,
+   "surface_off_mm": 0.0,
+   "pass": true,
+   "exit": 0,
+   "wall_s": 0.942,
+   "cpu_s": 0.904,
+   "said": "",
+   "info": {
+    "walls": 0,
+    "walls_faceted": 0,
+    "rounds": 1,
+    "snap_moved_ldu": 0.0,
+    "sweeps": 0
+   }
+  },
+  "strict": {
+   "made": true,
+   "solids": 1,
+   "shells": 1,
+   "closed": true,
+   "valid": true,
+   "free_edges": 0,
+   "edges_3plus": 0,
+   "volume_mm3": 384.1804983418691,
+   "area_mm2": 583.2289584142098,
+   "bbox_mm": [
+    [
+     -15.8,
+     -2.4,
+     -2.4
+    ],
+    [
+     15.8,
+     2.4,
+     2.4
+    ]
+   ],
+   "faces": {
+    "plane": 130
+   },
+   "n_faces": 130,
+   "bbox_off_mm": 0.0,
+   "probes_wrong": 0,
+   "surface_off_mm": 0.0,
+   "pass": true,
+   "exit": 0,
+   "wall_s": 0.814,
+   "cpu_s": 0.784,
+   "said": "",
+   "info": {
+    "walls": 0,
+    "walls_faceted": 0,
+    "rounds": 1,
+    "snap_moved_ldu": 0.0,
+    "sweeps": 0
+   }
+  }
+ },
+ "3713": {
+  "group": "mating",
+  "title": "Technic Bush with Two Flanges",
+  "probe_points": 1120,
+  "ldraw2solid": {
+   "made": true,
+   "solids": 1,
+   "shells": 1,
+   "closed": true,
+   "valid": true,
+   "free_edges": 0,
+   "edges_3plus": 0,
+   "volume_mm3": 148.9457083914756,
+   "area_mm2": 352.0735540178878,
+   "bbox_mm": [
+    [
+     -3.6,
+     -4.0,
+     -3.6
+    ],
+    [
+     3.6,
+     4.0,
+     3.6
+    ]
+   ],
+   "faces": {
+    "plane": 183
+   },
+   "n_faces": 183,
+   "bbox_off_mm": 0.0,
+   "probes_wrong": 67,
+   "surface_off_mm": 1.2977,
+   "pass": false,
+   "exit": 1,
+   "wall_s": 0.98,
+   "cpu_s": 1.057,
+   "said": "volume 148.9 mm^3, bounds error 0 LDU, caps left 42   -> NOT VALID"
+  },
+  "ours": {
+   "made": false,
+   "pass": false,
+   "exit": 1,
+   "wall_s": 3.389,
+   "cpu_s": 3.337,
+   "said": "RuntimeError: no closed material cell among 0",
+   "info": {
+    "walls": 13,
+    "walls_faceted": 13,
+    "rounds": 6,
+    "snap_moved_ldu": 0.0004900266150619134,
+    "sweeps": 0
+   }
+  },
+  "strict": {
+   "made": false,
+   "pass": false,
+   "exit": 1,
+   "wall_s": 1.707,
+   "cpu_s": 1.654,
+   "said": "RuntimeError: no closed material cell among 0",
+   "info": {
+    "walls": 13,
+    "walls_faceted": 0,
+    "rounds": 1,
+    "snap_moved_ldu": 0.0,
+    "sweeps": 0
+   }
+  }
+ },
+ "3647": {
+  "group": "mating",
+  "title": "Technic Gear 8 Tooth",
+  "probe_points": 1264,
+  "ldraw2solid": {
+   "made": false,
+   "pass": false,
+   "exit": "stopped at 60 s",
+   "wall_s": 60.597,
+   "cpu_s": 62.524,
+   "said": "=== 3647.dat: Technic Gear  8 Tooth"
+  },
+  "ours": {
+   "made": false,
+   "pass": false,
+   "exit": 1,
+   "wall_s": 2.962,
+   "cpu_s": 2.912,
+   "said": "RuntimeError: no closed material cell among 0",
+   "info": {
+    "walls": 1,
+    "walls_faceted": 1,
+    "rounds": 6,
+    "snap_moved_ldu": 0.00028187620635397435,
+    "sweeps": 0
+   }
+  },
+  "strict": {
+   "made": false,
+   "pass": false,
+   "exit": 1,
+   "wall_s": 2.007,
+   "cpu_s": 1.971,
+   "said": "29 of 1264 probes wrong",
+   "info": {
+    "walls": 1,
+    "walls_faceted": 0,
+    "rounds": 1,
+    "snap_moved_ldu": 0.0,
+    "sweeps": 0
+   }
+  }
+ },
+ "3001": {
+  "group": "mating",
+  "title": "Brick 2 x 4",
+  "probe_points": 1263,
+  "ldraw2solid": {
+   "made": true,
+   "solids": 1,
+   "shells": 1,
+   "closed": true,
+   "valid": true,
+   "free_edges": 0,
+   "edges_3plus": 0,
+   "volume_mm3": 2535.487385277858,
+   "area_mm2": 3648.6795579215627,
+   "bbox_mm": [
+    [
+     -16.0,
+     -8.0,
+     -9.6
+    ],
+    [
+     16.0,
+     8.0,
+     1.6
+    ]
+   ],
+   "faces": {
+    "plane": 25,
+    "cylinder": 14
+   },
+   "n_faces": 39,
+   "bbox_off_mm": 0.0,
+   "probes_wrong": 0,
+   "surface_off_mm": 0.0611,
+   "pass": true,
+   "exit": 0,
+   "wall_s": 1.045,
+   "cpu_s": 1.044,
+   "said": "wrote ldraw2solid/3001.step"
+  },
+  "ours": {
+   "made": true,
+   "solids": 1,
+   "shells": 1,
+   "closed": true,
+   "valid": true,
+   "free_edges": 0,
+   "edges_3plus": 0,
+   "volume_mm3": 2535.4873852778564,
+   "area_mm2": 3648.6795579215623,
+   "bbox_mm": [
+    [
+     -16.0,
+     -8.0,
+     -9.6
+    ],
+    [
+     16.0,
+     8.0,
+     1.6
+    ]
+   ],
+   "faces": {
+    "cylinder": 14,
+    "plane": 25
+   },
+   "n_faces": 39,
+   "bbox_off_mm": 0.0,
+   "probes_wrong": 0,
+   "surface_off_mm": 0.0611,
+   "pass": true,
+   "exit": 0,
+   "wall_s": 1.098,
+   "cpu_s": 1.059,
+   "said": "",
+   "info": {
+    "walls": 14,
+    "walls_faceted": 0,
+    "rounds": 1,
+    "snap_moved_ldu": 0.0,
+    "sweeps": 0
+   }
+  },
+  "strict": {
+   "made": true,
+   "solids": 1,
+   "shells": 1,
+   "closed": true,
+   "valid": true,
+   "free_edges": 0,
+   "edges_3plus": 0,
+   "volume_mm3": 2535.4873852778564,
+   "area_mm2": 3648.6795579215623,
+   "bbox_mm": [
+    [
+     -16.0,
+     -8.0,
+     -9.6
+    ],
+    [
+     16.0,
+     8.0,
+     1.6
+    ]
+   ],
+   "faces": {
+    "cylinder": 14,
+    "plane": 25
+   },
+   "n_faces": 39,
+   "bbox_off_mm": 0.0,
+   "probes_wrong": 0,
+   "surface_off_mm": 0.0611,
+   "pass": true,
+   "exit": 0,
+   "wall_s": 0.941,
+   "cpu_s": 0.888,
+   "said": "",
+   "info": {
+    "walls": 14,
+    "walls_faceted": 0,
+    "rounds": 1,
+    "snap_moved_ldu": 0.0,
+    "sweeps": 0
+   }
+  }
+ },
+ "3020": {
+  "group": "mating",
+  "title": "Plate 2 x 4",
+  "probe_points": 1207,
+  "ldraw2solid": {
+   "made": true,
+   "solids": 1,
+   "shells": 1,
+   "closed": true,
+   "valid": true,
+   "free_edges": 0,
+   "edges_3plus": 0,
+   "volume_mm3": 1347.7561515866682,
+   "area_mm2": 1826.231473693569,
+   "bbox_mm": [
+    [
+     -16.0,
+     -8.0,
+     -3.2
+    ],
+    [
+     16.0,
+     8.0,
+     1.6
+    ]
+   ],
+   "faces": {
+    "plane": 25,
+    "cylinder": 14
+   },
+   "n_faces": 39,
+   "bbox_off_mm": 0.0,
+   "probes_wrong": 0,
+   "surface_off_mm": 0.0592,
+   "pass": true,
+   "exit": 0,
+   "wall_s": 1.074,
+   "cpu_s": 1.058,
+   "said": "wrote ldraw2solid/3020.step"
+  },
+  "ours": {
+   "made": true,
+   "solids": 1,
+   "shells": 1,
+   "closed": true,
+   "valid": true,
+   "free_edges": 0,
+   "edges_3plus": 0,
+   "volume_mm3": 1347.7561515866682,
+   "area_mm2": 1826.2314736935691,
+   "bbox_mm": [
+    [
+     -16.0,
+     -8.0,
+     -3.2
+    ],
+    [
+     16.0,
+     8.0,
+     1.6
+    ]
+   ],
+   "faces": {
+    "cylinder": 14,
+    "plane": 25
+   },
+   "n_faces": 39,
+   "bbox_off_mm": 0.0,
+   "probes_wrong": 0,
+   "surface_off_mm": 0.0592,
+   "pass": true,
+   "exit": 0,
+   "wall_s": 1.049,
+   "cpu_s": 1.003,
+   "said": "",
+   "info": {
+    "walls": 14,
+    "walls_faceted": 0,
+    "rounds": 1,
+    "snap_moved_ldu": 0.0,
+    "sweeps": 0
+   }
+  },
+  "strict": {
+   "made": true,
+   "solids": 1,
+   "shells": 1,
+   "closed": true,
+   "valid": true,
+   "free_edges": 0,
+   "edges_3plus": 0,
+   "volume_mm3": 1347.7561515866682,
+   "area_mm2": 1826.2314736935691,
+   "bbox_mm": [
+    [
+     -16.0,
+     -8.0,
+     -3.2
+    ],
+    [
+     16.0,
+     8.0,
+     1.6
+    ]
+   ],
+   "faces": {
+    "cylinder": 14,
+    "plane": 25
+   },
+   "n_faces": 39,
+   "bbox_off_mm": 0.0,
+   "probes_wrong": 0,
+   "surface_off_mm": 0.0592,
+   "pass": true,
+   "exit": 0,
+   "wall_s": 0.941,
+   "cpu_s": 0.908,
+   "said": "",
+   "info": {
+    "walls": 14,
+    "walls_faceted": 0,
+    "rounds": 1,
+    "snap_moved_ldu": 0.0,
+    "sweeps": 0
+   }
+  }
+ },
+ "4589": {
+  "group": "curved",
+  "title": "Cone 1 x 1",
+  "probe_points": 1237,
+  "ldraw2solid": {
+   "made": false,
+   "pass": false,
+   "exit": 1,
+   "wall_s": 0.133,
+   "cpu_s": 0.085,
+   "said": "IndexError: index 248 is out of bounds for axis 0 with size 248"
+  },
+  "ours": {
+   "made": true,
+   "solids": 1,
+   "shells": 1,
+   "closed": true,
+   "valid": true,
+   "free_edges": 0,
+   "edges_3plus": 0,
+   "volume_mm3": 217.12690683871352,
+   "area_mm2": 413.86129738204824,
+   "bbox_mm": [
+    [
+     -4.0,
+     -4.0,
+     -9.6
+    ],
+    [
+     4.0,
+     4.0,
+     1.6
+    ]
+   ],
+   "faces": {
+    "cylinder": 4,
+    "cone": 1,
+    "plane": 85
+   },
+   "n_faces": 90,
+   "bbox_off_mm": 0.0,
+   "probes_wrong": 0,
+   "surface_off_mm": 0.1084,
+   "pass": true,
+   "exit": 0,
+   "wall_s": 1.333,
+   "cpu_s": 1.282,
+   "said": "",
+   "info": {
+    "walls": 8,
+    "walls_faceted": 1,
+    "rounds": 2,
+    "snap_moved_ldu": 0.0001598490485308623,
+    "sweeps": 0
+   }
+  },
+  "strict": {
+   "made": true,
+   "solids": 1,
+   "shells": 1,
+   "closed": true,
+   "valid": true,
+   "free_edges": 0,
+   "edges_3plus": 0,
+   "volume_mm3": 216.94211686351187,
+   "area_mm2": 413.9002754670909,
+   "bbox_mm": [
+    [
+     -4.0,
+     -4.0,
+     -9.6
+    ],
+    [
+     4.0,
+     4.0,
+     1.6
+    ]
+   ],
+   "faces": {
+    "cylinder": 5,
+    "cone": 1,
+    "plane": 223
+   },
+   "n_faces": 229,
+   "bbox_off_mm": 0.0,
+   "probes_wrong": 0,
+   "surface_off_mm": 0.1084,
+   "pass": true,
+   "exit": 0,
+   "wall_s": 1.413,
+   "cpu_s": 1.36,
+   "said": "",
+   "info": {
+    "walls": 8,
+    "walls_faceted": 0,
+    "rounds": 1,
+    "snap_moved_ldu": 0.0,
+    "sweeps": 0
+   }
+  }
+ },
+ "4740": {
+  "group": "curved",
+  "title": "Dish 2 x 2 Inverted",
+  "probe_points": 1269,
+  "ldraw2solid": {
+   "made": true,
+   "solids": 1,
+   "shells": 1,
+   "closed": true,
+   "valid": true,
+   "free_edges": 0,
+   "edges_3plus": 0,
+   "volume_mm3": 228.3735454040574,
+   "area_mm2": 584.1597333789622,
+   "bbox_mm": [
+    [
+     -8.0,
+     -8.0,
+     -3.2
+    ],
+    [
+     8.0,
+     8.0,
+     1.6
+    ]
+   ],
+   "faces": {
+    "plane": 131,
+    "cylinder": 2
+   },
+   "n_faces": 133,
+   "bbox_off_mm": 0.0,
+   "probes_wrong": 0,
+   "surface_off_mm": 0.0452,
+   "pass": true,
+   "exit": 0,
+   "wall_s": 0.869,
+   "cpu_s": 0.876,
+   "said": "wrote ldraw2solid/4740.step"
+  },
+  "ours": {
+   "made": true,
+   "solids": 1,
+   "shells": 1,
+   "closed": true,
+   "valid": true,
+   "free_edges": 0,
+   "edges_3plus": 0,
+   "volume_mm3": 235.91266433367838,
+   "area_mm2": 594.7618164634464,
+   "bbox_mm": [
+    [
+     -8.0,
+     -8.0,
+     -3.2
+    ],
+    [
+     8.0,
+     8.0,
+     1.6
+    ]
+   ],
+   "faces": {
+    "cylinder": 5,
+    "plane": 3,
+    "cone": 5
+   },
+   "n_faces": 13,
+   "bbox_off_mm": 0.0,
+   "probes_wrong": 0,
+   "surface_off_mm": 0.1506,
+   "pass": true,
+   "exit": 0,
+   "wall_s": 0.789,
+   "cpu_s": 0.782,
+   "said": "",
+   "info": {
+    "walls": 13,
+    "walls_faceted": 0,
+    "rounds": 1,
+    "snap_moved_ldu": 0.0,
+    "sweeps": 0
+   }
+  },
+  "strict": {
+   "made": true,
+   "solids": 1,
+   "shells": 1,
+   "closed": true,
+   "valid": true,
+   "free_edges": 0,
+   "edges_3plus": 0,
+   "volume_mm3": 235.91266433367838,
+   "area_mm2": 594.7618164634464,
+   "bbox_mm": [
+    [
+     -8.0,
+     -8.0,
+     -3.2
+    ],
+    [
+     8.0,
+     8.0,
+     1.6
+    ]
+   ],
+   "faces": {
+    "cylinder": 5,
+    "plane": 3,
+    "cone": 5
+   },
+   "n_faces": 13,
+   "bbox_off_mm": 0.0,
+   "probes_wrong": 0,
+   "surface_off_mm": 0.1506,
+   "pass": true,
+   "exit": 0,
+   "wall_s": 0.824,
+   "cpu_s": 0.812,
+   "said": "",
+   "info": {
+    "walls": 13,
+    "walls_faceted": 0,
+    "rounds": 1,
+    "snap_moved_ldu": 0.0,
+    "sweeps": 0
+   }
+  }
+ },
+ "5848": {
+  "group": "curved",
+  "title": "Brick 1 x 1 x 1 Round Quarter Dome with Curved Top",
+  "probe_points": 1272,
+  "ldraw2solid": {
+   "made": true,
+   "solids": 1,
+   "shells": 1,
+   "closed": true,
+   "valid": true,
+   "free_edges": 0,
+   "edges_3plus": 0,
+   "volume_mm3": 216.92445575501617,
+   "area_mm2": 381.31537415251563,
+   "bbox_mm": [
+    [
+     -0.0,
+     -8.0,
+     -9.6
+    ],
+    [
+     8.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "faces": {
+    "plane": 53
+   },
+   "n_faces": 53,
+   "bbox_off_mm": 0.0,
+   "probes_wrong": 0,
+   "surface_off_mm": 0.0002,
+   "pass": true,
+   "exit": 0,
+   "wall_s": 0.623,
+   "cpu_s": 0.597,
+   "said": "wrote ldraw2solid/5848.step"
+  },
+  "ours": {
+   "made": true,
+   "solids": 1,
+   "shells": 1,
+   "closed": true,
+   "valid": true,
+   "free_edges": 0,
+   "edges_3plus": 0,
+   "volume_mm3": 217.94273428513057,
+   "area_mm2": 382.6564012272809,
+   "bbox_mm": [
+    [
+     -0.0,
+     -8.0,
+     -9.6
+    ],
+    [
+     8.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "faces": {
+    "cylinder": 2,
+    "plane": 74
+   },
+   "n_faces": 76,
+   "bbox_off_mm": 0.0,
+   "probes_wrong": 0,
+   "surface_off_mm": 0.152,
+   "pass": true,
+   "exit": 0,
+   "wall_s": 0.93,
+   "cpu_s": 0.919,
+   "said": "",
+   "info": {
+    "walls": 2,
+    "walls_faceted": 0,
+    "rounds": 1,
+    "snap_moved_ldu": 0.0007643073526067717,
+    "sweeps": 0
+   }
+  },
+  "strict": {
+   "made": false,
+   "pass": false,
+   "exit": 1,
+   "wall_s": 0.772,
+   "cpu_s": 0.754,
+   "said": "RuntimeError: no closed material cell among 1",
+   "info": {
+    "walls": 2,
+    "walls_faceted": 0,
+    "rounds": 1,
+    "snap_moved_ldu": 0.0,
+    "sweeps": 0
+   }
+  }
+ },
+ "85543": {
+  "group": "curved",
+  "title": "Rubber Belt Round 15 / 1.6",
+  "probe_points": 1269,
+  "ldraw2solid": {
+   "made": true,
+   "solids": 1,
+   "shells": 1,
+   "closed": true,
+   "valid": true,
+   "free_edges": 0,
+   "edges_3plus": 0,
+   "volume_mm3": 97.67623712578501,
+   "area_mm2": 241.30848420782542,
+   "bbox_mm": [
+    [
+     -8.33325,
+     -0.83325,
+     -8.33325
+    ],
+    [
+     8.33325,
+     0.83325,
+     8.33325
+    ]
+   ],
+   "faces": {
+    "plane": 320
+   },
+   "n_faces": 320,
+   "bbox_off_mm": 0.0,
+   "probes_wrong": 0,
+   "surface_off_mm": 0.0001,
+   "pass": true,
+   "exit": 0,
+   "wall_s": 0.942,
+   "cpu_s": 0.991,
+   "said": "wrote ldraw2solid/85543.step"
+  },
+  "ours": {
+   "made": true,
+   "solids": 1,
+   "shells": 1,
+   "closed": true,
+   "valid": true,
+   "free_edges": 0,
+   "edges_3plus": 0,
+   "volume_mm3": 97.67622976771764,
+   "area_mm2": 241.30847846496366,
+   "bbox_mm": [
+    [
+     -8.33325,
+     -0.83325,
+     -8.33325
+    ],
+    [
+     8.33325,
+     0.83325,
+     8.33325
+    ]
+   ],
+   "faces": {
+    "plane": 512
+   },
+   "n_faces": 512,
+   "bbox_off_mm": 0.0,
+   "probes_wrong": 0,
+   "surface_off_mm": 0.0,
+   "pass": true,
+   "exit": 0,
+   "wall_s": 1.361,
+   "cpu_s": 1.33,
+   "said": "",
+   "info": {
+    "walls": 0,
+    "walls_faceted": 0,
+    "rounds": 1,
+    "snap_moved_ldu": 0.0,
+    "sweeps": 0
+   }
+  },
+  "strict": {
+   "made": true,
+   "solids": 1,
+   "shells": 1,
+   "closed": true,
+   "valid": true,
+   "free_edges": 0,
+   "edges_3plus": 0,
+   "volume_mm3": 97.67622976771764,
+   "area_mm2": 241.30847846496366,
+   "bbox_mm": [
+    [
+     -8.33325,
+     -0.83325,
+     -8.33325
+    ],
+    [
+     8.33325,
+     0.83325,
+     8.33325
+    ]
+   ],
+   "faces": {
+    "plane": 512
+   },
+   "n_faces": 512,
+   "bbox_off_mm": 0.0,
+   "probes_wrong": 0,
+   "surface_off_mm": 0.0,
+   "pass": true,
+   "exit": 0,
+   "wall_s": 1.215,
+   "cpu_s": 1.162,
+   "said": "",
+   "info": {
+    "walls": 0,
+    "walls_faceted": 0,
+    "rounds": 1,
+    "snap_moved_ldu": 0.0,
+    "sweeps": 0
+   }
+  }
+ },
+ "2583": {
+  "group": "curved",
+  "title": "Bar 1 x 8 x 3",
+  "probe_points": 1409,
+  "ldraw2solid": {
+   "made": true,
+   "solids": 1,
+   "shells": 1,
+   "closed": true,
+   "valid": true,
+   "free_edges": 0,
+   "edges_3plus": 0,
+   "volume_mm3": 1794.3964499928015,
+   "area_mm2": 2616.1713332868767,
+   "bbox_mm": [
+    [
+     -29.6,
+     -4.0,
+     -28.8
+    ],
+    [
+     29.6,
+     4.0,
+     1.6
+    ]
+   ],
+   "faces": {
+    "plane": 813,
+    "cylinder": 2
+   },
+   "n_faces": 815,
+   "bbox_off_mm": 0.0,
+   "probes_wrong": 0,
+   "surface_off_mm": 0.029,
+   "pass": true,
+   "exit": 1,
+   "wall_s": 2.424,
+   "cpu_s": 2.794,
+   "said": "volume 1794.4 mm^3 (expected differs by 0.0026), bounds error 2e-13 mm   -> NOT VALID"
+  },
+  "ours": {
+   "made": false,
+   "pass": false,
+   "exit": 1,
+   "wall_s": 20.275,
+   "cpu_s": 20.084,
+   "said": "17 of 1409 probes wrong",
+   "info": {
+    "walls": 22,
+    "walls_faceted": 22,
+    "rounds": 6,
+    "snap_moved_ldu": 0.0006046232281845068,
+    "sweeps": 0
+   }
+  },
+  "strict": {
+   "made": false,
+   "pass": false,
+   "exit": 1,
+   "wall_s": 4.588,
+   "cpu_s": 4.527,
+   "said": "139 of 1409 probes wrong",
+   "info": {
+    "walls": 38,
+    "walls_faceted": 0,
+    "rounds": 1,
+    "snap_moved_ldu": 0.0,
+    "sweeps": 4
+   }
+  }
+ }
+}

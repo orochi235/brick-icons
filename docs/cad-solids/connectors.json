@@ -1,0 +1,2277 @@
+{
+ "units": "mm",
+ "frame": "the STEP files': Z up, (x, z, -y) * 0.4 of LDraw's LDU",
+ "source": "LDCad shadow library, CC BY-SA 4.0, Roland Melkert and contributors",
+ "parts": {
+  "32523": {
+   "title": "Technic Beam  3",
+   "checked_against": [
+    "ldraw2solid/32523.step",
+    "ours/32523.step"
+   ],
+   "connectors": [
+    {
+     "kind": "pin_hole",
+     "gender": "female",
+     "position_mm": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "through": true,
+     "length_mm": 8.0,
+     "ends_mm": [
+      [
+       0.0,
+       0.0,
+       -4.0
+      ],
+      [
+       0.0,
+       0.0,
+       4.0
+      ]
+     ],
+     "profile_mm": [
+      {
+       "shape": "round",
+       "radius": 3.2,
+       "length": 0.8
+      },
+      {
+       "shape": "round",
+       "radius": 2.4,
+       "length": 6.4
+      },
+      {
+       "shape": "round",
+       "radius": 3.2,
+       "length": 0.8
+      }
+     ],
+     "source": "beamhole.dat",
+     "check": {
+      "ldraw2solid/32523.step": {
+       "cylinder_faces": 1,
+       "axis_off_mm": 0.0,
+       "covers_mm": 6.4,
+       "expected_mm": 6.4,
+       "ok": true
+      },
+      "ours/32523.step": {
+       "cylinder_faces": 1,
+       "axis_off_mm": 0.0,
+       "covers_mm": 6.4,
+       "expected_mm": 6.4,
+       "ok": true
+      }
+     }
+    },
+    {
+     "kind": "pin_hole",
+     "gender": "female",
+     "position_mm": [
+      0.0,
+      -8.0,
+      0.0
+     ],
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "through": true,
+     "length_mm": 8.0,
+     "ends_mm": [
+      [
+       0.0,
+       -8.0,
+       -4.0
+      ],
+      [
+       0.0,
+       -8.0,
+       4.0
+      ]
+     ],
+     "profile_mm": [
+      {
+       "shape": "round",
+       "radius": 3.2,
+       "length": 0.8
+      },
+      {
+       "shape": "round",
+       "radius": 2.4,
+       "length": 6.4
+      },
+      {
+       "shape": "round",
+       "radius": 3.2,
+       "length": 0.8
+      }
+     ],
+     "source": "beamhole.dat",
+     "check": {
+      "ldraw2solid/32523.step": {
+       "cylinder_faces": 1,
+       "axis_off_mm": 0.0,
+       "covers_mm": 6.4,
+       "expected_mm": 6.4,
+       "ok": true
+      },
+      "ours/32523.step": {
+       "cylinder_faces": 1,
+       "axis_off_mm": 0.0,
+       "covers_mm": 6.4,
+       "expected_mm": 6.4,
+       "ok": true
+      }
+     }
+    },
+    {
+     "kind": "pin_hole",
+     "gender": "female",
+     "position_mm": [
+      0.0,
+      8.0,
+      0.0
+     ],
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "through": true,
+     "length_mm": 8.0,
+     "ends_mm": [
+      [
+       0.0,
+       8.0,
+       -4.0
+      ],
+      [
+       0.0,
+       8.0,
+       4.0
+      ]
+     ],
+     "profile_mm": [
+      {
+       "shape": "round",
+       "radius": 3.2,
+       "length": 0.8
+      },
+      {
+       "shape": "round",
+       "radius": 2.4,
+       "length": 6.4
+      },
+      {
+       "shape": "round",
+       "radius": 3.2,
+       "length": 0.8
+      }
+     ],
+     "source": "connhole.dat",
+     "check": {
+      "ldraw2solid/32523.step": {
+       "cylinder_faces": 1,
+       "axis_off_mm": 0.0,
+       "covers_mm": 6.4,
+       "expected_mm": 6.4,
+       "ok": true
+      },
+      "ours/32523.step": {
+       "cylinder_faces": 1,
+       "axis_off_mm": 0.0,
+       "covers_mm": 6.4,
+       "expected_mm": 6.4,
+       "ok": true
+      }
+     }
+    }
+   ]
+  },
+  "32316": {
+   "title": "Technic Beam  5",
+   "checked_against": [
+    "ldraw2solid/32316.step",
+    "ours/32316.step"
+   ],
+   "connectors": [
+    {
+     "kind": "pin_hole",
+     "gender": "female",
+     "position_mm": [
+      0.0,
+      -16.0,
+      0.0
+     ],
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "through": true,
+     "length_mm": 8.0,
+     "ends_mm": [
+      [
+       0.0,
+       -16.0,
+       -4.0
+      ],
+      [
+       0.0,
+       -16.0,
+       4.0
+      ]
+     ],
+     "profile_mm": [
+      {
+       "shape": "round",
+       "radius": 3.2,
+       "length": 0.8
+      },
+      {
+       "shape": "round",
+       "radius": 2.4,
+       "length": 6.4
+      },
+      {
+       "shape": "round",
+       "radius": 3.2,
+       "length": 0.8
+      }
+     ],
+     "source": "beamhole.dat",
+     "check": {
+      "ldraw2solid/32316.step": {
+       "cylinder_faces": 1,
+       "axis_off_mm": 0.0,
+       "covers_mm": 6.4,
+       "expected_mm": 6.4,
+       "ok": true
+      },
+      "ours/32316.step": {
+       "cylinder_faces": 1,
+       "axis_off_mm": 0.0,
+       "covers_mm": 6.4,
+       "expected_mm": 6.4,
+       "ok": true
+      }
+     }
+    },
+    {
+     "kind": "pin_hole",
+     "gender": "female",
+     "position_mm": [
+      0.0,
+      -8.0,
+      0.0
+     ],
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "through": true,
+     "length_mm": 8.0,
+     "ends_mm": [
+      [
+       0.0,
+       -8.0,
+       -4.0
+      ],
+      [
+       0.0,
+       -8.0,
+       4.0
+      ]
+     ],
+     "profile_mm": [
+      {
+       "shape": "round",
+       "radius": 3.2,
+       "length": 0.8
+      },
+      {
+       "shape": "round",
+       "radius": 2.4,
+       "length": 6.4
+      },
+      {
+       "shape": "round",
+       "radius": 3.2,
+       "length": 0.8
+      }
+     ],
+     "source": "beamhole.dat",
+     "check": {
+      "ldraw2solid/32316.step": {
+       "cylinder_faces": 1,
+       "axis_off_mm": 0.0,
+       "covers_mm": 6.4,
+       "expected_mm": 6.4,
+       "ok": true
+      },
+      "ours/32316.step": {
+       "cylinder_faces": 1,
+       "axis_off_mm": 0.0,
+       "covers_mm": 6.4,
+       "expected_mm": 6.4,
+       "ok": true
+      }
+     }
+    },
+    {
+     "kind": "pin_hole",
+     "gender": "female",
+     "position_mm": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "through": true,
+     "length_mm": 8.0,
+     "ends_mm": [
+      [
+       0.0,
+       0.0,
+       -4.0
+      ],
+      [
+       0.0,
+       0.0,
+       4.0
+      ]
+     ],
+     "profile_mm": [
+      {
+       "shape": "round",
+       "radius": 3.2,
+       "length": 0.8
+      },
+      {
+       "shape": "round",
+       "radius": 2.4,
+       "length": 6.4
+      },
+      {
+       "shape": "round",
+       "radius": 3.2,
+       "length": 0.8
+      }
+     ],
+     "source": "beamhole.dat",
+     "check": {
+      "ldraw2solid/32316.step": {
+       "cylinder_faces": 1,
+       "axis_off_mm": 0.0,
+       "covers_mm": 6.4,
+       "expected_mm": 6.4,
+       "ok": true
+      },
+      "ours/32316.step": {
+       "cylinder_faces": 1,
+       "axis_off_mm": 0.0,
+       "covers_mm": 6.4,
+       "expected_mm": 6.4,
+       "ok": true
+      }
+     }
+    },
+    {
+     "kind": "pin_hole",
+     "gender": "female",
+     "position_mm": [
+      0.0,
+      8.0,
+      0.0
+     ],
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "through": true,
+     "length_mm": 8.0,
+     "ends_mm": [
+      [
+       0.0,
+       8.0,
+       -4.0
+      ],
+      [
+       0.0,
+       8.0,
+       4.0
+      ]
+     ],
+     "profile_mm": [
+      {
+       "shape": "round",
+       "radius": 3.2,
+       "length": 0.8
+      },
+      {
+       "shape": "round",
+       "radius": 2.4,
+       "length": 6.4
+      },
+      {
+       "shape": "round",
+       "radius": 3.2,
+       "length": 0.8
+      }
+     ],
+     "source": "beamhole.dat",
+     "check": {
+      "ldraw2solid/32316.step": {
+       "cylinder_faces": 1,
+       "axis_off_mm": 0.0,
+       "covers_mm": 6.4,
+       "expected_mm": 6.4,
+       "ok": true
+      },
+      "ours/32316.step": {
+       "cylinder_faces": 1,
+       "axis_off_mm": 0.0,
+       "covers_mm": 6.4,
+       "expected_mm": 6.4,
+       "ok": true
+      }
+     }
+    },
+    {
+     "kind": "pin_hole",
+     "gender": "female",
+     "position_mm": [
+      0.0,
+      16.0,
+      0.0
+     ],
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "through": true,
+     "length_mm": 8.0,
+     "ends_mm": [
+      [
+       0.0,
+       16.0,
+       -4.0
+      ],
+      [
+       0.0,
+       16.0,
+       4.0
+      ]
+     ],
+     "profile_mm": [
+      {
+       "shape": "round",
+       "radius": 3.2,
+       "length": 0.8
+      },
+      {
+       "shape": "round",
+       "radius": 2.4,
+       "length": 6.4
+      },
+      {
+       "shape": "round",
+       "radius": 3.2,
+       "length": 0.8
+      }
+     ],
+     "source": "connhole.dat",
+     "check": {
+      "ldraw2solid/32316.step": {
+       "cylinder_faces": 1,
+       "axis_off_mm": 0.0,
+       "covers_mm": 6.4,
+       "expected_mm": 6.4,
+       "ok": true
+      },
+      "ours/32316.step": {
+       "cylinder_faces": 1,
+       "axis_off_mm": 0.0,
+       "covers_mm": 6.4,
+       "expected_mm": 6.4,
+       "ok": true
+      }
+     }
+    }
+   ]
+  },
+  "2780": {
+   "title": "Technic Pin with Friction and Slots",
+   "checked_against": [
+    "build_shape's open faces, no closed solid"
+   ],
+   "connectors": [
+    {
+     "kind": "pin",
+     "gender": "male",
+     "position_mm": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "axis": [
+      -1.0,
+      0.0,
+      0.0
+     ],
+     "through": false,
+     "length_mm": 8.0,
+     "ends_mm": [
+      [
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       -8.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "profile_mm": [
+      {
+       "shape": "round",
+       "radius": 3.2,
+       "length": 0.8
+      },
+      {
+       "shape": "round",
+       "radius": 2.4,
+       "length": 6.4
+      },
+      {
+       "shape": "flexible",
+       "radius": 2.5,
+       "length": 0.8
+      }
+     ],
+     "source": "confric5.dat",
+     "check": {
+      "build_shape's open faces, no closed solid": {
+       "cylinder_faces": 5,
+       "axis_off_mm": 0.0,
+       "covers_mm": 6.4,
+       "expected_mm": 6.4,
+       "ok": true
+      }
+     }
+    },
+    {
+     "kind": "pin",
+     "gender": "male",
+     "position_mm": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "axis": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "through": false,
+     "length_mm": 8.0,
+     "ends_mm": [
+      [
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       8.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "profile_mm": [
+      {
+       "shape": "round",
+       "radius": 3.2,
+       "length": 0.8
+      },
+      {
+       "shape": "round",
+       "radius": 2.4,
+       "length": 6.4
+      },
+      {
+       "shape": "flexible",
+       "radius": 2.5,
+       "length": 0.8
+      }
+     ],
+     "source": "confric5.dat",
+     "check": {
+      "build_shape's open faces, no closed solid": {
+       "cylinder_faces": 5,
+       "axis_off_mm": 0.0,
+       "covers_mm": 6.4,
+       "expected_mm": 6.4,
+       "ok": true
+      }
+     }
+    },
+    {
+     "kind": "bar_hole",
+     "gender": "female",
+     "position_mm": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "axis": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "through": true,
+     "length_mm": 16.0,
+     "ends_mm": [
+      [
+       -8.0,
+       0.0,
+       0.0
+      ],
+      [
+       8.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "profile_mm": [
+      {
+       "shape": "round",
+       "radius": 1.6,
+       "length": 16.0
+      }
+     ],
+     "source": "3673.dat",
+     "check": null
+    }
+   ]
+  },
+  "3705": {
+   "title": "Technic Axle  4",
+   "checked_against": [
+    "ldraw2solid/3705.step",
+    "ours/3705.step"
+   ],
+   "connectors": [
+    {
+     "kind": "axle",
+     "gender": "male",
+     "position_mm": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "axis": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "through": true,
+     "length_mm": 32.0,
+     "ends_mm": [
+      [
+       -16.0,
+       0.0,
+       0.0
+      ],
+      [
+       16.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "profile_mm": [
+      {
+       "shape": "axle",
+       "radius": 2.4,
+       "length": 32.0
+      }
+     ],
+     "source": "3705.dat",
+     "check": {
+      "ldraw2solid/3705.step": {
+       "flank_directions": 2,
+       "cross": true,
+       "ok": true
+      },
+      "ours/3705.step": {
+       "flank_directions": 2,
+       "cross": true,
+       "ok": true
+      }
+     }
+    }
+   ]
+  },
+  "3713": {
+   "title": "Technic Bush with Two Flanges",
+   "checked_against": [
+    "build_shape's open faces, no closed solid"
+   ],
+   "connectors": [
+    {
+     "kind": "axle_hole",
+     "gender": "female",
+     "position_mm": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "axis": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "through": true,
+     "length_mm": 8.0,
+     "ends_mm": [
+      [
+       0.0,
+       4.0,
+       0.0
+      ],
+      [
+       0.0,
+       -4.0,
+       0.0
+      ]
+     ],
+     "profile_mm": [
+      {
+       "shape": "axle",
+       "radius": 2.4,
+       "length": 8.0
+      }
+     ],
+     "source": "axlehol5.dat",
+     "check": {
+      "build_shape's open faces, no closed solid": {
+       "flank_directions": 2,
+       "cross": true,
+       "ok": true
+      }
+     }
+    }
+   ]
+  },
+  "3647": {
+   "title": "Technic Gear  8 Tooth",
+   "checked_against": [
+    "build_shape's open faces, no closed solid"
+   ],
+   "connectors": [
+    {
+     "kind": "axle_hole",
+     "gender": "female",
+     "position_mm": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "axis": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "through": true,
+     "length_mm": 8.0,
+     "ends_mm": [
+      [
+       0.0,
+       4.0,
+       0.0
+      ],
+      [
+       0.0,
+       -4.0,
+       0.0
+      ]
+     ],
+     "profile_mm": [
+      {
+       "shape": "axle",
+       "radius": 2.4,
+       "length": 8.0
+      }
+     ],
+     "source": "axlehole.dat",
+     "check": {
+      "build_shape's open faces, no closed solid": {
+       "flank_directions": 2,
+       "cross": true,
+       "ok": true
+      }
+     }
+    }
+   ]
+  },
+  "3001": {
+   "title": "Brick  2 x  4",
+   "checked_against": [
+    "ldraw2solid/3001.step",
+    "ours/3001.step"
+   ],
+   "connectors": [
+    {
+     "kind": "stud",
+     "gender": "male",
+     "position_mm": [
+      12.0,
+      4.0,
+      0.0
+     ],
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "through": false,
+     "length_mm": 1.6,
+     "ends_mm": [
+      [
+       12.0,
+       4.0,
+       0.0
+      ],
+      [
+       12.0,
+       4.0,
+       1.6
+      ]
+     ],
+     "profile_mm": [
+      {
+       "shape": "round",
+       "radius": 2.4,
+       "length": 1.6
+      }
+     ],
+     "source": "stud.dat",
+     "check": {
+      "ldraw2solid/3001.step": {
+       "cylinder_faces": 1,
+       "axis_off_mm": 0.0,
+       "covers_mm": 1.6,
+       "expected_mm": 1.6,
+       "ok": true
+      },
+      "ours/3001.step": {
+       "cylinder_faces": 1,
+       "axis_off_mm": 0.0,
+       "covers_mm": 1.6,
+       "expected_mm": 1.6,
+       "ok": true
+      }
+     }
+    },
+    {
+     "kind": "stud",
+     "gender": "male",
+     "position_mm": [
+      4.0,
+      4.0,
+      0.0
+     ],
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "through": false,
+     "length_mm": 1.6,
+     "ends_mm": [
+      [
+       4.0,
+       4.0,
+       0.0
+      ],
+      [
+       4.0,
+       4.0,
+       1.6
+      ]
+     ],
+     "profile_mm": [
+      {
+       "shape": "round",
+       "radius": 2.4,
+       "length": 1.6
+      }
+     ],
+     "source": "stud.dat",
+     "check": {
+      "ldraw2solid/3001.step": {
+       "cylinder_faces": 1,
+       "axis_off_mm": 0.0,
+       "covers_mm": 1.6,
+       "expected_mm": 1.6,
+       "ok": true
+      },
+      "ours/3001.step": {
+       "cylinder_faces": 1,
+       "axis_off_mm": 0.0,
+       "covers_mm": 1.6,
+       "expected_mm": 1.6,
+       "ok": true
+      }
+     }
+    },
+    {
+     "kind": "stud",
+     "gender": "male",
+     "position_mm": [
+      -4.0,
+      4.0,
+      0.0
+     ],
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "through": false,
+     "length_mm": 1.6,
+     "ends_mm": [
+      [
+       -4.0,
+       4.0,
+       0.0
+      ],
+      [
+       -4.0,
+       4.0,
+       1.6
+      ]
+     ],
+     "profile_mm": [
+      {
+       "shape": "round",
+       "radius": 2.4,
+       "length": 1.6
+      }
+     ],
+     "source": "stud.dat",
+     "check": {
+      "ldraw2solid/3001.step": {
+       "cylinder_faces": 1,
+       "axis_off_mm": 0.0,
+       "covers_mm": 1.6,
+       "expected_mm": 1.6,
+       "ok": true
+      },
+      "ours/3001.step": {
+       "cylinder_faces": 1,
+       "axis_off_mm": 0.0,
+       "covers_mm": 1.6,
+       "expected_mm": 1.6,
+       "ok": true
+      }
+     }
+    },
+    {
+     "kind": "stud",
+     "gender": "male",
+     "position_mm": [
+      -12.0,
+      4.0,
+      0.0
+     ],
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "through": false,
+     "length_mm": 1.6,
+     "ends_mm": [
+      [
+       -12.0,
+       4.0,
+       0.0
+      ],
+      [
+       -12.0,
+       4.0,
+       1.6
+      ]
+     ],
+     "profile_mm": [
+      {
+       "shape": "round",
+       "radius": 2.4,
+       "length": 1.6
+      }
+     ],
+     "source": "stud.dat",
+     "check": {
+      "ldraw2solid/3001.step": {
+       "cylinder_faces": 1,
+       "axis_off_mm": 0.0,
+       "covers_mm": 1.6,
+       "expected_mm": 1.6,
+       "ok": true
+      },
+      "ours/3001.step": {
+       "cylinder_faces": 1,
+       "axis_off_mm": 0.0,
+       "covers_mm": 1.6,
+       "expected_mm": 1.6,
+       "ok": true
+      }
+     }
+    },
+    {
+     "kind": "stud",
+     "gender": "male",
+     "position_mm": [
+      12.0,
+      -4.0,
+      0.0
+     ],
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "through": false,
+     "length_mm": 1.6,
+     "ends_mm": [
+      [
+       12.0,
+       -4.0,
+       0.0
+      ],
+      [
+       12.0,
+       -4.0,
+       1.6
+      ]
+     ],
+     "profile_mm": [
+      {
+       "shape": "round",
+       "radius": 2.4,
+       "length": 1.6
+      }
+     ],
+     "source": "stud.dat",
+     "check": {
+      "ldraw2solid/3001.step": {
+       "cylinder_faces": 1,
+       "axis_off_mm": 0.0,
+       "covers_mm": 1.6,
+       "expected_mm": 1.6,
+       "ok": true
+      },
+      "ours/3001.step": {
+       "cylinder_faces": 1,
+       "axis_off_mm": 0.0,
+       "covers_mm": 1.6,
+       "expected_mm": 1.6,
+       "ok": true
+      }
+     }
+    },
+    {
+     "kind": "stud",
+     "gender": "male",
+     "position_mm": [
+      4.0,
+      -4.0,
+      0.0
+     ],
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "through": false,
+     "length_mm": 1.6,
+     "ends_mm": [
+      [
+       4.0,
+       -4.0,
+       0.0
+      ],
+      [
+       4.0,
+       -4.0,
+       1.6
+      ]
+     ],
+     "profile_mm": [
+      {
+       "shape": "round",
+       "radius": 2.4,
+       "length": 1.6
+      }
+     ],
+     "source": "stud.dat",
+     "check": {
+      "ldraw2solid/3001.step": {
+       "cylinder_faces": 1,
+       "axis_off_mm": 0.0,
+       "covers_mm": 1.6,
+       "expected_mm": 1.6,
+       "ok": true
+      },
+      "ours/3001.step": {
+       "cylinder_faces": 1,
+       "axis_off_mm": 0.0,
+       "covers_mm": 1.6,
+       "expected_mm": 1.6,
+       "ok": true
+      }
+     }
+    },
+    {
+     "kind": "stud",
+     "gender": "male",
+     "position_mm": [
+      -4.0,
+      -4.0,
+      0.0
+     ],
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "through": false,
+     "length_mm": 1.6,
+     "ends_mm": [
+      [
+       -4.0,
+       -4.0,
+       0.0
+      ],
+      [
+       -4.0,
+       -4.0,
+       1.6
+      ]
+     ],
+     "profile_mm": [
+      {
+       "shape": "round",
+       "radius": 2.4,
+       "length": 1.6
+      }
+     ],
+     "source": "stud.dat",
+     "check": {
+      "ldraw2solid/3001.step": {
+       "cylinder_faces": 1,
+       "axis_off_mm": 0.0,
+       "covers_mm": 1.6,
+       "expected_mm": 1.6,
+       "ok": true
+      },
+      "ours/3001.step": {
+       "cylinder_faces": 1,
+       "axis_off_mm": 0.0,
+       "covers_mm": 1.6,
+       "expected_mm": 1.6,
+       "ok": true
+      }
+     }
+    },
+    {
+     "kind": "stud",
+     "gender": "male",
+     "position_mm": [
+      -12.0,
+      -4.0,
+      0.0
+     ],
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "through": false,
+     "length_mm": 1.6,
+     "ends_mm": [
+      [
+       -12.0,
+       -4.0,
+       0.0
+      ],
+      [
+       -12.0,
+       -4.0,
+       1.6
+      ]
+     ],
+     "profile_mm": [
+      {
+       "shape": "round",
+       "radius": 2.4,
+       "length": 1.6
+      }
+     ],
+     "source": "stud.dat",
+     "check": {
+      "ldraw2solid/3001.step": {
+       "cylinder_faces": 1,
+       "axis_off_mm": 0.0,
+       "covers_mm": 1.6,
+       "expected_mm": 1.6,
+       "ok": true
+      },
+      "ours/3001.step": {
+       "cylinder_faces": 1,
+       "axis_off_mm": 0.0,
+       "covers_mm": 1.6,
+       "expected_mm": 1.6,
+       "ok": true
+      }
+     }
+    },
+    {
+     "kind": "stud_socket",
+     "gender": "female",
+     "position_mm": [
+      -12.0,
+      -4.0,
+      -9.6
+     ],
+     "axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "through": false,
+     "length_mm": 8.0,
+     "ends_mm": [
+      [
+       -12.0,
+       -4.0,
+       -9.6
+      ],
+      [
+       -12.0,
+       -4.0,
+       -1.6
+      ]
+     ],
+     "profile_mm": [
+      {
+       "shape": "round",
+       "radius": 2.4,
+       "length": 8.0
+      }
+     ],
+     "source": "3001s01.dat",
+     "check": null
+    },
+    {
+     "kind": "stud_socket",
+     "gender": "female",
+     "position_mm": [
+      -12.0,
+      4.0,
+      -9.6
+     ],
+     "axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "through": false,
+     "length_mm": 8.0,
+     "ends_mm": [
+      [
+       -12.0,
+       4.0,
+       -9.6
+      ],
+      [
+       -12.0,
+       4.0,
+       -1.6
+      ]
+     ],
+     "profile_mm": [
+      {
+       "shape": "round",
+       "radius": 2.4,
+       "length": 8.0
+      }
+     ],
+     "source": "3001s01.dat",
+     "check": null
+    },
+    {
+     "kind": "stud_socket",
+     "gender": "female",
+     "position_mm": [
+      -4.0,
+      -4.0,
+      -9.6
+     ],
+     "axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "through": false,
+     "length_mm": 8.0,
+     "ends_mm": [
+      [
+       -4.0,
+       -4.0,
+       -9.6
+      ],
+      [
+       -4.0,
+       -4.0,
+       -1.6
+      ]
+     ],
+     "profile_mm": [
+      {
+       "shape": "round",
+       "radius": 2.4,
+       "length": 8.0
+      }
+     ],
+     "source": "3001s01.dat",
+     "check": null
+    },
+    {
+     "kind": "stud_socket",
+     "gender": "female",
+     "position_mm": [
+      -4.0,
+      4.0,
+      -9.6
+     ],
+     "axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "through": false,
+     "length_mm": 8.0,
+     "ends_mm": [
+      [
+       -4.0,
+       4.0,
+       -9.6
+      ],
+      [
+       -4.0,
+       4.0,
+       -1.6
+      ]
+     ],
+     "profile_mm": [
+      {
+       "shape": "round",
+       "radius": 2.4,
+       "length": 8.0
+      }
+     ],
+     "source": "3001s01.dat",
+     "check": null
+    },
+    {
+     "kind": "stud_socket",
+     "gender": "female",
+     "position_mm": [
+      4.0,
+      -4.0,
+      -9.6
+     ],
+     "axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "through": false,
+     "length_mm": 8.0,
+     "ends_mm": [
+      [
+       4.0,
+       -4.0,
+       -9.6
+      ],
+      [
+       4.0,
+       -4.0,
+       -1.6
+      ]
+     ],
+     "profile_mm": [
+      {
+       "shape": "round",
+       "radius": 2.4,
+       "length": 8.0
+      }
+     ],
+     "source": "3001s01.dat",
+     "check": null
+    },
+    {
+     "kind": "stud_socket",
+     "gender": "female",
+     "position_mm": [
+      4.0,
+      4.0,
+      -9.6
+     ],
+     "axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "through": false,
+     "length_mm": 8.0,
+     "ends_mm": [
+      [
+       4.0,
+       4.0,
+       -9.6
+      ],
+      [
+       4.0,
+       4.0,
+       -1.6
+      ]
+     ],
+     "profile_mm": [
+      {
+       "shape": "round",
+       "radius": 2.4,
+       "length": 8.0
+      }
+     ],
+     "source": "3001s01.dat",
+     "check": null
+    },
+    {
+     "kind": "stud_socket",
+     "gender": "female",
+     "position_mm": [
+      12.0,
+      -4.0,
+      -9.6
+     ],
+     "axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "through": false,
+     "length_mm": 8.0,
+     "ends_mm": [
+      [
+       12.0,
+       -4.0,
+       -9.6
+      ],
+      [
+       12.0,
+       -4.0,
+       -1.6
+      ]
+     ],
+     "profile_mm": [
+      {
+       "shape": "round",
+       "radius": 2.4,
+       "length": 8.0
+      }
+     ],
+     "source": "3001s01.dat",
+     "check": null
+    },
+    {
+     "kind": "stud_socket",
+     "gender": "female",
+     "position_mm": [
+      12.0,
+      4.0,
+      -9.6
+     ],
+     "axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "through": false,
+     "length_mm": 8.0,
+     "ends_mm": [
+      [
+       12.0,
+       4.0,
+       -9.6
+      ],
+      [
+       12.0,
+       4.0,
+       -1.6
+      ]
+     ],
+     "profile_mm": [
+      {
+       "shape": "round",
+       "radius": 2.4,
+       "length": 8.0
+      }
+     ],
+     "source": "3001s01.dat",
+     "check": null
+    }
+   ]
+  },
+  "3020": {
+   "title": "Plate  2 x  4",
+   "checked_against": [
+    "ldraw2solid/3020.step",
+    "ours/3020.step"
+   ],
+   "connectors": [
+    {
+     "kind": "stud",
+     "gender": "male",
+     "position_mm": [
+      12.0,
+      4.0,
+      0.0
+     ],
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "through": false,
+     "length_mm": 1.6,
+     "ends_mm": [
+      [
+       12.0,
+       4.0,
+       0.0
+      ],
+      [
+       12.0,
+       4.0,
+       1.6
+      ]
+     ],
+     "profile_mm": [
+      {
+       "shape": "round",
+       "radius": 2.4,
+       "length": 1.6
+      }
+     ],
+     "source": "stud.dat",
+     "check": {
+      "ldraw2solid/3020.step": {
+       "cylinder_faces": 1,
+       "axis_off_mm": 0.0,
+       "covers_mm": 1.6,
+       "expected_mm": 1.6,
+       "ok": true
+      },
+      "ours/3020.step": {
+       "cylinder_faces": 1,
+       "axis_off_mm": 0.0,
+       "covers_mm": 1.6,
+       "expected_mm": 1.6,
+       "ok": true
+      }
+     }
+    },
+    {
+     "kind": "stud",
+     "gender": "male",
+     "position_mm": [
+      4.0,
+      4.0,
+      0.0
+     ],
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "through": false,
+     "length_mm": 1.6,
+     "ends_mm": [
+      [
+       4.0,
+       4.0,
+       0.0
+      ],
+      [
+       4.0,
+       4.0,
+       1.6
+      ]
+     ],
+     "profile_mm": [
+      {
+       "shape": "round",
+       "radius": 2.4,
+       "length": 1.6
+      }
+     ],
+     "source": "stud.dat",
+     "check": {
+      "ldraw2solid/3020.step": {
+       "cylinder_faces": 1,
+       "axis_off_mm": 0.0,
+       "covers_mm": 1.6,
+       "expected_mm": 1.6,
+       "ok": true
+      },
+      "ours/3020.step": {
+       "cylinder_faces": 1,
+       "axis_off_mm": 0.0,
+       "covers_mm": 1.6,
+       "expected_mm": 1.6,
+       "ok": true
+      }
+     }
+    },
+    {
+     "kind": "stud",
+     "gender": "male",
+     "position_mm": [
+      -4.0,
+      4.0,
+      0.0
+     ],
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "through": false,
+     "length_mm": 1.6,
+     "ends_mm": [
+      [
+       -4.0,
+       4.0,
+       0.0
+      ],
+      [
+       -4.0,
+       4.0,
+       1.6
+      ]
+     ],
+     "profile_mm": [
+      {
+       "shape": "round",
+       "radius": 2.4,
+       "length": 1.6
+      }
+     ],
+     "source": "stud.dat",
+     "check": {
+      "ldraw2solid/3020.step": {
+       "cylinder_faces": 1,
+       "axis_off_mm": 0.0,
+       "covers_mm": 1.6,
+       "expected_mm": 1.6,
+       "ok": true
+      },
+      "ours/3020.step": {
+       "cylinder_faces": 1,
+       "axis_off_mm": 0.0,
+       "covers_mm": 1.6,
+       "expected_mm": 1.6,
+       "ok": true
+      }
+     }
+    },
+    {
+     "kind": "stud",
+     "gender": "male",
+     "position_mm": [
+      -12.0,
+      4.0,
+      0.0
+     ],
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "through": false,
+     "length_mm": 1.6,
+     "ends_mm": [
+      [
+       -12.0,
+       4.0,
+       0.0
+      ],
+      [
+       -12.0,
+       4.0,
+       1.6
+      ]
+     ],
+     "profile_mm": [
+      {
+       "shape": "round",
+       "radius": 2.4,
+       "length": 1.6
+      }
+     ],
+     "source": "stud.dat",
+     "check": {
+      "ldraw2solid/3020.step": {
+       "cylinder_faces": 1,
+       "axis_off_mm": 0.0,
+       "covers_mm": 1.6,
+       "expected_mm": 1.6,
+       "ok": true
+      },
+      "ours/3020.step": {
+       "cylinder_faces": 1,
+       "axis_off_mm": 0.0,
+       "covers_mm": 1.6,
+       "expected_mm": 1.6,
+       "ok": true
+      }
+     }
+    },
+    {
+     "kind": "stud",
+     "gender": "male",
+     "position_mm": [
+      12.0,
+      -4.0,
+      0.0
+     ],
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "through": false,
+     "length_mm": 1.6,
+     "ends_mm": [
+      [
+       12.0,
+       -4.0,
+       0.0
+      ],
+      [
+       12.0,
+       -4.0,
+       1.6
+      ]
+     ],
+     "profile_mm": [
+      {
+       "shape": "round",
+       "radius": 2.4,
+       "length": 1.6
+      }
+     ],
+     "source": "stud.dat",
+     "check": {
+      "ldraw2solid/3020.step": {
+       "cylinder_faces": 1,
+       "axis_off_mm": 0.0,
+       "covers_mm": 1.6,
+       "expected_mm": 1.6,
+       "ok": true
+      },
+      "ours/3020.step": {
+       "cylinder_faces": 1,
+       "axis_off_mm": 0.0,
+       "covers_mm": 1.6,
+       "expected_mm": 1.6,
+       "ok": true
+      }
+     }
+    },
+    {
+     "kind": "stud",
+     "gender": "male",
+     "position_mm": [
+      4.0,
+      -4.0,
+      0.0
+     ],
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "through": false,
+     "length_mm": 1.6,
+     "ends_mm": [
+      [
+       4.0,
+       -4.0,
+       0.0
+      ],
+      [
+       4.0,
+       -4.0,
+       1.6
+      ]
+     ],
+     "profile_mm": [
+      {
+       "shape": "round",
+       "radius": 2.4,
+       "length": 1.6
+      }
+     ],
+     "source": "stud.dat",
+     "check": {
+      "ldraw2solid/3020.step": {
+       "cylinder_faces": 1,
+       "axis_off_mm": 0.0,
+       "covers_mm": 1.6,
+       "expected_mm": 1.6,
+       "ok": true
+      },
+      "ours/3020.step": {
+       "cylinder_faces": 1,
+       "axis_off_mm": 0.0,
+       "covers_mm": 1.6,
+       "expected_mm": 1.6,
+       "ok": true
+      }
+     }
+    },
+    {
+     "kind": "stud",
+     "gender": "male",
+     "position_mm": [
+      -4.0,
+      -4.0,
+      0.0
+     ],
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "through": false,
+     "length_mm": 1.6,
+     "ends_mm": [
+      [
+       -4.0,
+       -4.0,
+       0.0
+      ],
+      [
+       -4.0,
+       -4.0,
+       1.6
+      ]
+     ],
+     "profile_mm": [
+      {
+       "shape": "round",
+       "radius": 2.4,
+       "length": 1.6
+      }
+     ],
+     "source": "stud.dat",
+     "check": {
+      "ldraw2solid/3020.step": {
+       "cylinder_faces": 1,
+       "axis_off_mm": 0.0,
+       "covers_mm": 1.6,
+       "expected_mm": 1.6,
+       "ok": true
+      },
+      "ours/3020.step": {
+       "cylinder_faces": 1,
+       "axis_off_mm": 0.0,
+       "covers_mm": 1.6,
+       "expected_mm": 1.6,
+       "ok": true
+      }
+     }
+    },
+    {
+     "kind": "stud",
+     "gender": "male",
+     "position_mm": [
+      -12.0,
+      -4.0,
+      0.0
+     ],
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "through": false,
+     "length_mm": 1.6,
+     "ends_mm": [
+      [
+       -12.0,
+       -4.0,
+       0.0
+      ],
+      [
+       -12.0,
+       -4.0,
+       1.6
+      ]
+     ],
+     "profile_mm": [
+      {
+       "shape": "round",
+       "radius": 2.4,
+       "length": 1.6
+      }
+     ],
+     "source": "stud.dat",
+     "check": {
+      "ldraw2solid/3020.step": {
+       "cylinder_faces": 1,
+       "axis_off_mm": 0.0,
+       "covers_mm": 1.6,
+       "expected_mm": 1.6,
+       "ok": true
+      },
+      "ours/3020.step": {
+       "cylinder_faces": 1,
+       "axis_off_mm": 0.0,
+       "covers_mm": 1.6,
+       "expected_mm": 1.6,
+       "ok": true
+      }
+     }
+    },
+    {
+     "kind": "stud_socket",
+     "gender": "female",
+     "position_mm": [
+      -12.0,
+      -4.0,
+      -3.2
+     ],
+     "axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "through": false,
+     "length_mm": 1.6,
+     "ends_mm": [
+      [
+       -12.0,
+       -4.0,
+       -3.2
+      ],
+      [
+       -12.0,
+       -4.0,
+       -1.6
+      ]
+     ],
+     "profile_mm": [
+      {
+       "shape": "round",
+       "radius": 2.4,
+       "length": 1.6
+      }
+     ],
+     "source": "3020.dat",
+     "check": null
+    },
+    {
+     "kind": "stud_socket",
+     "gender": "female",
+     "position_mm": [
+      -12.0,
+      4.0,
+      -3.2
+     ],
+     "axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "through": false,
+     "length_mm": 1.6,
+     "ends_mm": [
+      [
+       -12.0,
+       4.0,
+       -3.2
+      ],
+      [
+       -12.0,
+       4.0,
+       -1.6
+      ]
+     ],
+     "profile_mm": [
+      {
+       "shape": "round",
+       "radius": 2.4,
+       "length": 1.6
+      }
+     ],
+     "source": "3020.dat",
+     "check": null
+    },
+    {
+     "kind": "stud_socket",
+     "gender": "female",
+     "position_mm": [
+      -4.0,
+      -4.0,
+      -3.2
+     ],
+     "axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "through": false,
+     "length_mm": 1.6,
+     "ends_mm": [
+      [
+       -4.0,
+       -4.0,
+       -3.2
+      ],
+      [
+       -4.0,
+       -4.0,
+       -1.6
+      ]
+     ],
+     "profile_mm": [
+      {
+       "shape": "round",
+       "radius": 2.4,
+       "length": 1.6
+      }
+     ],
+     "source": "3020.dat",
+     "check": null
+    },
+    {
+     "kind": "stud_socket",
+     "gender": "female",
+     "position_mm": [
+      -4.0,
+      4.0,
+      -3.2
+     ],
+     "axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "through": false,
+     "length_mm": 1.6,
+     "ends_mm": [
+      [
+       -4.0,
+       4.0,
+       -3.2
+      ],
+      [
+       -4.0,
+       4.0,
+       -1.6
+      ]
+     ],
+     "profile_mm": [
+      {
+       "shape": "round",
+       "radius": 2.4,
+       "length": 1.6
+      }
+     ],
+     "source": "3020.dat",
+     "check": null
+    },
+    {
+     "kind": "stud_socket",
+     "gender": "female",
+     "position_mm": [
+      4.0,
+      -4.0,
+      -3.2
+     ],
+     "axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "through": false,
+     "length_mm": 1.6,
+     "ends_mm": [
+      [
+       4.0,
+       -4.0,
+       -3.2
+      ],
+      [
+       4.0,
+       -4.0,
+       -1.6
+      ]
+     ],
+     "profile_mm": [
+      {
+       "shape": "round",
+       "radius": 2.4,
+       "length": 1.6
+      }
+     ],
+     "source": "3020.dat",
+     "check": null
+    },
+    {
+     "kind": "stud_socket",
+     "gender": "female",
+     "position_mm": [
+      4.0,
+      4.0,
+      -3.2
+     ],
+     "axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "through": false,
+     "length_mm": 1.6,
+     "ends_mm": [
+      [
+       4.0,
+       4.0,
+       -3.2
+      ],
+      [
+       4.0,
+       4.0,
+       -1.6
+      ]
+     ],
+     "profile_mm": [
+      {
+       "shape": "round",
+       "radius": 2.4,
+       "length": 1.6
+      }
+     ],
+     "source": "3020.dat",
+     "check": null
+    },
+    {
+     "kind": "stud_socket",
+     "gender": "female",
+     "position_mm": [
+      12.0,
+      -4.0,
+      -3.2
+     ],
+     "axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "through": false,
+     "length_mm": 1.6,
+     "ends_mm": [
+      [
+       12.0,
+       -4.0,
+       -3.2
+      ],
+      [
+       12.0,
+       -4.0,
+       -1.6
+      ]
+     ],
+     "profile_mm": [
+      {
+       "shape": "round",
+       "radius": 2.4,
+       "length": 1.6
+      }
+     ],
+     "source": "3020.dat",
+     "check": null
+    },
+    {
+     "kind": "stud_socket",
+     "gender": "female",
+     "position_mm": [
+      12.0,
+      4.0,
+      -3.2
+     ],
+     "axis": [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     "through": false,
+     "length_mm": 1.6,
+     "ends_mm": [
+      [
+       12.0,
+       4.0,
+       -3.2
+      ],
+      [
+       12.0,
+       4.0,
+       -1.6
+      ]
+     ],
+     "profile_mm": [
+      {
+       "shape": "round",
+       "radius": 2.4,
+       "length": 1.6
+      }
+     ],
+     "source": "3020.dat",
+     "check": null
+    }
+   ]
+  }
+ }
+}
