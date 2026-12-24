@@ -1,3 +1,65 @@
+## 2026-12-23: LDraw parts as CAD solids; the verdict is ldraw2solid
+
+Branch `worktree-buildable-parts`, in `.claude/worktrees/buildable-parts`; not merged or pushed.
+The brief is finished. Results, reasons, and caveats are in `docs/cad-solids/README.md`, and the
+code is in `scripts/cad/`. Nothing in `brick_icons/` or the goldens changed.
+
+The request, 2026-12-24T00:13:23.159Z:
+
+> here's an updated brief from the agent i've been planning with
+>
+>
+> Goal: find out whether brick-icons turns LDraw parts into better CAD solids
+> than the existing tool, ldraw2solid (github.com/Qbort/ldraw2solid). The end
+> use is designing custom parts that mate with real LEGO parts.
+>
+> Work in a new worktree. Don't change engine behavior or goldens. Clone
+> ldraw2solid outside this repo, and read its README and code before running it.
+>
+> 1. Parts. Pick about 12, in two groups, and confirm each id's description
+>    in its .dat file:
+>    - Mating: Technic beams, a friction pin, an axle, a bush, a gear, and a
+>      2x4 brick and plate.
+>    - Curved: parts with cones, spheres, tori or bent tubes. Choose them with
+>      part_features in corpus.db (open it read-only) and sweep.py.
+>
+> 2. Solids. Convert each part both ways: ldraw2solid as shipped, and
+>    occt.build_shape plus whatever closing step it needs. Export STEP in mm
+>    (1 LDU = 0.4 mm). Re-import every file and report, per part and tool:
+>    - closed solid or not, BRepCheck validity, free edge count
+>    - volume and bounding box, with any disagreement between the tools
+>    - faces by surface type (plane, cylinder, cone, sphere, torus, other)
+>    - run time, and the reason for any failure
+>    Don't loosen tolerances to get a pass. Render the disagreements and look
+>    at them before explaining them.
+>
+> 3. Connectors. For the mating parts only, write connectors.json: kind,
+>    position and outward axis in mm, in the same frame as the STEP file. Use
+>    the LDCad shadow library if you can get it. Otherwise use the positions
+>    facts.py computes before it reduces them to counts. Check each pin and
+>    axle hole against the cylinder or cross-shaped faces in the solid.
+>
+> Stop there. Don't design the bracket or scale up to the whole library.
+>
+> Finish with the results table and one verdict: use ldraw2solid, use ours, or
+> contribute our curved-surface handling to it. "ldraw2solid is good enough"
+> is a perfectly good result.
+>
+> Deliver: the STEP files, connectors.json and the table, in one folder.
+
+Decided along the way, and not in the code:
+
+- An earlier brief also asked for an LDraw model checker (floating and colliding bricks). The one
+  above replaced it, so that was dropped.
+- `hlr.default_roots` finds `p/48` primitives before `p`, which swaps 16-sided walls for 48-sided
+  ones. Drawings are fine with it, but it opens solids. `ours.py` works around it for its own process,
+  and the engine was left alone as asked.
+- Nothing was sent to ldraw2solid. The `IndexError` in `_cancel_self_contact` and the manifold3d 4
+  break are both worth reporting, if Mike wants that.
+
+Next, only if Mike asks: the bracket. Its hole and axle sizes can come from `connectors.json`,
+which covers the pin, bush, and gear even though neither tool makes a solid of them.
+
 ## 2026-11-22: the lab is on weasel 2.0.0; `onto test` needs `--in brick-icons`
 
 The lab runs on @weasel-js 2.0.0 (`30dace8`, `e9b3102`), with vite 8 and vitest 4, and on
